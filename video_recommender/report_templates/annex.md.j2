@@ -1,0 +1,76 @@
+# Anexo de robustez y procedencia
+
+Complementa MEMORIA.md. Reúne comprobaciones que no forman parte del flujo pedido por el enunciado. Los límites de la evaluación se declaran en el resumen de la memoria.
+
+{% if cache and near %}
+## Auditoría de procedencia y sensibilidad
+
+Los {{ facts.clips }} conjuntos de fotogramas MobileNet de v2 reutilizan la caché v1, validada contra el SHA256 del vídeo fuente. Las probabilidades y los vectores v2 se calcularon de nuevo. Se reextrajeron seis vídeos: el primero de train y test de cada categoría. Coincidencia de recuentos en toda la muestra: sí; identidad de píxeles decodificados: sí; máxima diferencia absoluta de probabilidades: {{ number(cache.maximum_probability_delta,8) }}. La muestra inicial no probaba equivalencia de toda la caché; la auditoría completa posterior reextrae y compara todos los clips, como se detalla más adelante. CSV: reports/frame_cache_audit.csv.
+
+Se examinaron {{ number(near.frames_scanned,0) }} fotogramas con dHash de 256 bits y {{ number(near.cross_split_video_pairs,0) }} parejas de vídeos de la misma categoría en particiones distintas. Regla exploratoria: al menos dos coincidencias de distancia <=10 con fotogramas distintos de ambos vídeos, o mínimo <=6. El mínimo observado fue {{ near.minimum_distance }}/256 y se marcaron {{ near.flagged_pairs }} parejas. Se conservan todos los mínimos, candidatos y hojas de inspección. Este cribado perceptivo detecta candidatos: no demuestra ausencia de fuga ni reconoce todas las tomas del mismo evento. La revisión visual y sus límites se documentan en reports/near_duplicates_visual_review.json. Este cribado conserva las particiones y los modelos históricos. La comparación por eventos utiliza una nueva partición y modelos separados.
+
+La inspección confirmó dos parejas casi idénticas entre Biking_g05 (validación) y Biking_g11 (entrenamiento), y observó semejanza de evento entre HorseRiding_g10 y HorseRiding_g11 sin demostrar duplicación. La separación por grupos oficiales no garantizaba independencia visual. El dHash no marcó candidatos de test con ese umbral; el cribado semántico posterior sí encontró posibles relaciones de evento con test, detalladas en los análisis complementarios; lo que no demuestra ausencia de dependencia. Las métricas originales se conservan como históricas y su validación puede ser optimista.
+
+Se entrenaron de nuevo los seis métodos en cuatro escenarios de sensibilidad. Los dos primeros excluyen del entrenamiento Biking_g11 (6 clips) y, además, HorseRiding_g10 (13 clips en total); los otros dos atienden las posibles relaciones de evento con test descritas en los análisis complementarios. La validación y el test permanecieron iguales; el catálogo de recuperación excluyó los grupos retirados. C se volvió a elegir en validación en cada caso. Son análisis posteriores al diagnóstico, no nuevas pruebas ciegas. Probabilidades sigue ganando en validación en los cuatro escenarios.
+
+La tabla completa de los cuatro escenarios se presenta en los análisis complementarios de robustez; los 24 modelos adicionales y sus rejillas se conservan en models/sensitivity y sensitivity_summary.json.
+
+No se sustituyen los modelos históricos ni se cambia el ganador en función del test. La API de consulta aplica además la relación confirmada Biking_g05/Biking_g11 para excluir ambos grupos al recibir una fuente conocida de cualquiera de ellos. Esta protección del catálogo no modifica retrospectivamente las métricas históricas.
+
+{% else %}
+
+{% endif %}
+
+{{ robustness_section }}
+
+{{ event_section }}
+
+{% if study %}
+## Cobertura y ajuste de la receta fijada
+
+La búsqueda original y el ajuste de referencia usan los 247 vídeos de entrenamiento y sus 4.449 fotogramas MobileNet. La validación reserva 100 vídeos y la prueba histórica 86, con 43, 15 y 15 fuentes oficiales respectivamente. El cuaderno ejecuta la búsqueda de C en 0,1, 1 y 10 y reproduce el ganador de las seis representaciones. Probabilidades 2 fps alcanza F1 macro de 100,00 % en validación con los tres valores, de modo que la validación no distingue entre ellos: C = 0,1 procede de la regla de desempate fijada de antemano, que prefiere la mayor regularización.
+
+{{ tables.development }}
+
+El candidato incorpora los 347 vídeos de desarrollo y mantiene C = 0,1. Su ajuste costó {{ number(study.development_refit.fit_seconds) }} s y conserva la misma exactitud histórica. Se guarda con identidad propia en reports/revision_profesor_20261118/development_classifier.joblib como paso intermedio. El modelo final lo sustituye, con C elegido por validación cruzada.
+
+{% else %}
+
+{% endif %}
+
+{% if study %}
+## Estudio del presupuesto de la cabeza
+
+Se entrenaron candidatos hasta 240 épocas, con penalizaciones de pesos 0,0001, 0,001 y 0,01, utilizando todos los 160 recortes de entrenamiento y los 48 de validación del conjunto reducido. Cada clase aporta 40 recortes de entrenamiento y 12 de validación. El estudio sobre vectores congelados costó {{ number(study.seconds) }} s. La menor entropía cruzada de validación pasó de {{ number(budget.original_loss,5) }} a {{ number(study.best_validation_candidate.validation_loss,5) }}, con penalización {{ number(study.best_validation_candidate.weight_decay,4) }} y época {{ study.best_validation_candidate.best_epoch }}. El candidato seleccionado por pérdida obtiene F1 macro de {{ percent(study.best_validation_candidate.validation_f1) }}. {% if budget.at_limit %}Las tres penalizaciones alcanzan su mínimo en la época {{ budget.last_epoch }}, el límite del presupuesto, y la pérdida aún baja entre {{ number(budget.minimum_drop,4) }} y {{ number(budget.maximum_drop,4) }} en las diez últimas épocas. Por tanto, {{ budget.last_epoch }} épocas tampoco demuestran convergencia.{% endif %} La cabeza entregada conserva las 60 épocas y su evaluación histórica. Los candidatos quedan guardados para revisión y sus métricas de prueba no se calculan. La curva y las huellas se conservan en reports/revision_profesor_20261118.
+
+{% else %}
+
+{% endif %}
+
+{% if quality %}
+## Evaluación anidada y diversidad: detalle
+
+{{ quality_section }}
+{% endif %}
+
+## Perfiles de objetos por categoría
+
+Estos perfiles describen las representaciones del catálogo; no son explicaciones causales del clasificador.
+
+![Importancia media de clases de ImageNet por categoría](assets/figures/objects_mobilenet.png)
+
+![Confianza y cobertura de clases de COCO por categoría](assets/figures/objects_masks.png)
+
+## Diagnóstico ilustrativo de activaciones
+
+{% if activation_reading %}
+### Activaciones y diagnóstico de casos conocidos
+
+{{ activation_reading }}
+
+![Entrada y activaciones de tres casos conocidos](assets/figures/activation_maps.png)
+
+{% else %}
+
+{% endif %}
+

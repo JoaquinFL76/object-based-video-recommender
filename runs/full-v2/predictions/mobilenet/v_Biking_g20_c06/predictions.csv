@@ -1,0 +1,25 @@
+frame,class,confidence
+1,unicycle,0.2961421
+2,unicycle,0.23061644
+3,unicycle,0.34929594
+4,passenger car,0.1187207
+5,unicycle,0.62746155
+6,jinrikisha,0.16980785
+7,unicycle,0.5886948
+8,unicycle,0.6417144
+9,unicycle,0.44507137
+10,unicycle,0.5669059
+11,unicycle,0.29623476
+12,passenger car,0.0704371
+13,picket fence,0.17879204
+14,picket fence,0.37784445
+15,picket fence,0.36541128
+16,ski,0.1634478
+17,unicycle,0.20738222
+18,breakwater,0.16765144
+19,unicycle,0.24640185
+20,unicycle,0.15906438
+21,unicycle,0.5165501
+22,unicycle,0.39484861
+23,unicycle,0.59338677
+24,unicycle,0.49937218

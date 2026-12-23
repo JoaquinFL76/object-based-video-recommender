@@ -1,0 +1,52 @@
+{
+  "run_id": "full-v2",
+  "query": "v_Biking_g01_c01",
+  "classifier": {
+    "run_id": "full-v2",
+    "method": "probabilities",
+    "model": "347 vídeos de desarrollo",
+    "video_id": "v_Biking_g01_c01",
+    "category": "Biking",
+    "probabilities": {
+      "Biking": 0.9999604225158691,
+      "HorseRiding": 2.216688881162554e-05,
+      "Rowing": 1.745360168570187e-05
+    },
+    "probabilities_are_calibrated": false,
+    "nearest_train_cosine": 0.9458930311390522,
+    "validation_minimum_cosine": 0.26395941508857634,
+    "outside_validation_range": false,
+    "domain_note": "Similitud dentro del rango observado en validación; no garantiza pertenencia al dominio."
+  },
+  "mask_area_classifier": {
+    "run_id": "full-v2",
+    "method": "mask_area",
+    "model": "histórico: 247 vídeos de entrenamiento",
+    "video_id": "v_Biking_g01_c01",
+    "category": "Biking",
+    "probabilities": {
+      "Biking": 0.9994508368143034,
+      "HorseRiding": 0.0003883800430379913,
+      "Rowing": 0.00016078314265859575
+    },
+    "probabilities_are_calibrated": false,
+    "nearest_train_cosine": 0.9996304679366447,
+    "validation_minimum_cosine": 0.6494011078709282,
+    "outside_validation_range": false,
+    "domain_note": "Similitud dentro del rango observado en validación; no garantiza pertenencia al dominio."
+  },
+  "recommendations": [
+    "v_Biking_g20_c02",
+    "v_Biking_g20_c03",
+    "v_Biking_g09_c01",
+    "v_Biking_g20_c05",
+    "v_Biking_g02_c05",
+    "v_Biking_g16_c04",
+    "v_Biking_g04_c02",
+    "v_Biking_g24_c04",
+    "v_Biking_g07_c01",
+    "v_Biking_g04_c05"
+  ],
+  "saved_vector_and_raw_file_predictions_agree": true,
+  "known_source_group_excluded": true
+}

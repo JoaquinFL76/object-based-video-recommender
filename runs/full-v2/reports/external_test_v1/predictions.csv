@@ -1,0 +1,70 @@
+category,title,author,predicted,confidence,p10,warned,nearest_cosine
+Biking,File:22 BMX 1 Mountain bike Karelian Jam 2021.webm,andrewkrizhanovskyincorporatesaudiolesfretwelloneforpeteccbysajamendocom,Biking,0.99977475,1.0,False,0.7850528844715708
+Biking,File:Bikepark Maribor Red Line 2019.webm,siegizellner,Biking,0.9962655,1.0,False,0.6304707449520014
+Biking,File:Bmx Life 01.ogv,mostafameraji,Rowing,0.9041426,0.0,False,0.7882501434536422
+Biking,File:Bmx Life 02.ogv,mostafameraji,Biking,0.9987239,1.0,False,0.8951466908736627
+Biking,File:CUBE Mountain Bikes 2013 Stereo Super HPC Bike mtb Mountainbike test 4k video Trail Bike 2012.webm,httpswwwyoutubecomuserhandysheriff,Biking,0.86582196,1.0,False,0.456836807443436
+Biking,File:Downhill bike park Kranjska Gora.webm,maksberc,HorseRiding,0.628869,0.2,False,0.31041282613116417
+Biking,File:Državno prvenstvo v spustu 2012 - TrbowleTV.webm,trbowletv,Rowing,0.4680057,0.2,False,0.2783363784615168
+Biking,File:FR MTB DOWNHILL FONTE GRANDE MEIO MOLHADO MEIO RAPIDO.ogv,rafaelm1n3r0,Biking,0.9553221,1.0,False,0.43749341756251087
+Biking,File:FREERIDE DONWHILL MTB FONTE GRANDE VITORA ES - TRILHA ALL MOUNTAIN ANUVEADO CHUVA - 4-4.ogv,rafaelm1n3r0,Biking,0.50841326,1.0,True,0.20440873671003668
+Biking,File:Garmin Virb- Downhill Golovec 2.webm,kracalniktv,Biking,0.646298,0.8,False,0.41899853980247304
+Biking,"File:Giro d'Italia 2018 bicycle race, launch of stage 3 , Beer Sheva.webm",dannyw,Biking,0.8891511,1.0,False,0.37280139540350354
+Biking,File:Gravel bike race in southeast Oregon (28438800417).webm,blmoregonampwashington,HorseRiding,0.48769763,0.4,False,0.439056015741023
+Biking,File:Gravel bike race in southeast Oregon (42340124455).webm,blmoregonampwashington,HorseRiding,0.785652,0.1,False,0.6141246617463055
+Biking,File:Jumping with bicycle Novgorod 2018.ogv,englishandrewkrizhanovsky,Biking,0.9962245,1.0,False,0.8286119127426582
+Biking,File:Ljubljana Golovec mtb + zemljevid.webm,andrejluki,Biking,0.90049607,1.0,False,0.5379492025830404
+Biking,File:Long manuals on a mountainbike.webm,raddefaehrtradd,Rowing,0.9904255,0.0,False,0.8838966818479184
+Biking,File:MTB Madeira -2-1 2017 Climb- Canical - Pico do Arieiro.webm,hanneswanta,Rowing,0.97133565,0.0,False,0.76156379913211
+Biking,File:Megavalanche 2014 Front row action.webm,mrgeolearn,Rowing,0.63477826,0.2,True,0.1458565966985384
+Biking,"File:Mountain Biking in Kullu, Himachal Pradesh.webm",madhrakangri,Biking,0.7845619,0.5,False,0.343818593977499
+Biking,File:Mtb black hole bike fest koroška.webm,gajbapira,Biking,0.95606947,1.0,False,0.7154398657492888
+Biking,"File:New mountain bike skills track in Bwlch Nant yr Arian, Powys, Wales.webm",naturalresourceswalescyfoethnaturiolcymru,Biking,0.5367625,0.5,False,0.4903071856752012
+Biking,File:PXO - Porto Santo MTB - 2018.webm,mtbmadeiratrailsampbikes,Biking,0.9964713,1.0,False,0.7640847683486615
+Biking,"File:Rogla Bikepark - Slovenia - Trail 8. Uncut POV, no music.webm",ridewithr,HorseRiding,0.6718665,0.3,False,0.5445161513220468
+Biking,File:Scott Gambler 920 - Rock and flow trail - Bike Park Krvavec.webm,andro46,Biking,0.47014546,0.3,False,0.34815039344904763
+Biking,File:Slovenia MTB - Rašica.webm,ariantodorovi,Rowing,0.3422801,0.2,False,0.283545631388499
+Biking,File:Slovenian Alps Mountain Biking with Sacred Rides.webm,sacredrides,Biking,0.96336204,0.9,False,0.87301187453766
+Biking,File:Specialized bike park pohorje with bike30 - bike demo downhill.webm,georgemichailidis,Biking,0.9997937,1.0,False,0.9600813621410432
+Biking,File:Technical Hardtail riding ( all mountain - enduro ).webm,raddefaehrtradd,Biking,0.9741692,1.0,False,0.8825527758792299
+Biking,"File:William and Mary Tidewater Classic 2014, road cycling race - finish line.webm",michaellevesque,Biking,0.7680847,0.6,True,0.24148749096732036
+Biking,File:Worsleys Track 248.webm,schwede66,Biking,0.98821604,0.9,False,0.9251036887980392
+HorseRiding,File:0.2014 Reiten auf den Huzulen Pferden in Rudawka am Wisłok.webm,silar,HorseRiding,0.99963915,1.0,False,0.96616803546064
+HorseRiding,File:20110812 Nomad Horse Racing Zhanzong Tibet.ogv,ggia,Biking,0.9647858,0.1,False,0.7769908714076087
+HorseRiding,File:4H Florida State 2014 SrEqOF.webm,bamit001,HorseRiding,0.9994221,1.0,False,0.5511261580671794
+HorseRiding,File:American Saddlebred Horses Racking.WebM,bettywillsatsme,HorseRiding,0.9997137,1.0,False,0.8538251600006361
+HorseRiding,"File:Billy Twomey, Bordeaux World Cup Jumping 2014.webm",promthe33,Rowing,0.5488633,0.4,False,0.3932460442886351
+HorseRiding,File:Buzkashi - 45 Flickr - Fotosharing.webm,httpswwwflickrcomphotosgriffhome,HorseRiding,0.9989619,1.0,False,0.6899022227431704
+HorseRiding,File:C1 Dressage....webm,xjumpovertheoxer,HorseRiding,0.99987864,1.0,False,0.9079455483620221
+HorseRiding,File:CIR Cluny 1.ogv,pleclowntalk,HorseRiding,0.82379717,0.7,False,0.4693928211970589
+HorseRiding,"File:Concours hippique te Dordrecht - Spiegel der beweging nr. 6, item 7 50149.webm",filmdienstdernsbproducent,Rowing,0.62641007,0.3,False,0.38157685737891234
+HorseRiding,File:Desert Horse - Leitz Thalia.webm,leitzcinewetzlar,Rowing,0.9837938,0.0,False,0.8472580006478688
+HorseRiding,"File:Hausa horse riders dressed in traditional attire, proudly showcasing Hausa culture, traditional horsemanship, and royal heritage 2.webm",halimawaziri,HorseRiding,0.89681363,1.0,True,0.24460955084676544
+HorseRiding,"File:Hausa horse riders dressed in traditional attire, proudly showcasing Hausa culture, traditional horsemanship, and royal heritage.webm",halimawaziri,HorseRiding,0.76182586,0.9,False,0.2664911260561693
+HorseRiding,File:Horse jump video.webm,dushanhanuska,HorseRiding,0.9723532,1.0,False,0.7150942506621872
+HorseRiding,File:Horse riding at Stiegl 2011 01.ogv,matthiaskabel,HorseRiding,0.97357565,0.9,False,0.9305752310560887
+HorseRiding,File:Passage Piaffe perfect.ogv,pferdiatvthomasvogel,HorseRiding,0.98822415,1.0,False,0.9545508175653463
+HorseRiding,"File:President Reagan horseback riding with Queen Elizabeth II at Windsor castle on June 8, 1982.webm",reaganlibrary,HorseRiding,0.99063486,1.0,False,0.766663183628256
+HorseRiding,"File:Roger-Yves Bost, Bordeaux World Cup Jumping 2014.webm",promthe33,HorseRiding,0.4967451,0.6,False,0.34621848923707094
+HorseRiding,File:Te paard tijdens open dag manege Pompveld - Altena TV.webm,atv,HorseRiding,0.99813265,1.0,False,0.732084731478904
+HorseRiding,File:Villa-borg-2011-reitkunst.ogv,rhmaster,HorseRiding,0.9997094,1.0,False,0.8032669141526445
+HorseRiding,File:Western Equitation Youth.WebM,bettywillsatsme,HorseRiding,0.99921465,1.0,False,0.8035779055390887
+Rowing,File:23e Cottwich Almelo Regatta.webm,aavisie,Rowing,0.46516222,0.6,False,0.6279832046314765
+Rowing,File:Bumps race Oxford 1999.ogv,dl40482,Rowing,0.99629754,1.0,False,0.6295021448626009
+Rowing,File:Europese kampioenschappen roeien op de Amstel.ogv,polygoonhollandsnieuws,Rowing,0.98090714,0.9,False,0.554056261481783
+Rowing,File:Gig-Rowing-Tom-Corser-2005.ogv,tomcorser,Rowing,0.99175304,1.0,False,0.5881897027373054
+Rowing,File:InriggerRowingVejle.ogv,elgaard,Rowing,0.9998103,1.0,False,0.8542134166729743
+Rowing,File:Quad scull (coxed four) with four women rowing at Regattastrecke Oberschleißheim in Germany.webm,pittigrilli,Rowing,0.9999616,1.0,False,0.9323009134427378
+Rowing,File:ROWING - Tacen - Ljubljana - Slovenia - 17.6.2023.webm,janefran,Rowing,0.999164,1.0,False,0.9942490494539747
+Rowing,File:ROWING Women's Single Sculls Final - 28th Summer Universiade 2015 Gwangju.webm,fisutv,Rowing,0.9999491,1.0,False,0.9364834636866374
+Rowing,File:Rowing - sport - odaiba - japan - 2016 6 19.webm,nesnad,Rowing,0.9997421,1.0,False,0.9166747565948951
+Rowing,File:Rowing boat racing 8-man + cox.webm,splashtv,Rowing,0.9999205,1.0,False,0.8478798173833125
+Rowing,File:Rowing canal.webm,sergeysokolov,Rowing,0.99743587,1.0,False,0.9056599303172307
+Rowing,File:Rowing competition on the Manning River.webm,jaredmckenzie,Rowing,0.9994048,1.0,False,0.9727344121311888
+Rowing,File:Rowing in Amsterdam.webm,janainali,Rowing,0.9930615,1.0,False,0.5011981291591348
+Rowing,"File:Rowing-1280187, Dingle Peninsula, Co. Kerry, Ireland.webm",maoileann,Rowing,0.9996214,1.0,False,0.9264559481835254
+Rowing,"File:SanSebastian.Flag of La Concha, 2012.webm",ermell,Rowing,0.9736728,0.9,False,0.7847491712071534
+Rowing,File:St Mary's Rowing Club (53305509341).webm,httpswwwflickrcomphotosflowcomm,Rowing,0.4870999,0.8,True,0.16635651026382564
+Rowing,File:Uganda rowing sports in Bunjako.webm,samsonssemakadde,Rowing,0.9999243,1.0,False,0.8400359244224388
+Rowing,File:Uganda rowing sports.webm,samsonssemakadde,Rowing,0.999316,1.0,False,0.9804153302264124
+Rowing,"File:Video of man rowing in a professional sport rowing boat at Regattastrecke Oberschleißheim, Germany.webm",pittigrilli,Rowing,0.99800724,1.0,False,0.8296691569423342

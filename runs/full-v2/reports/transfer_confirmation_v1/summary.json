@@ -1,0 +1,62 @@
+{
+  "run_id": "full-v2",
+  "source": "COCO train2017, imágenes no usadas en el bonus",
+  "selection_salt": "confirmacion-2026",
+  "selected_before_download": true,
+  "head_retrained": false,
+  "crops": 200,
+  "correct": 184,
+  "accuracy": 0.92,
+  "accuracy_wilson95": [
+    0.8740105113029428,
+    0.9501594142951284
+  ],
+  "f1_macro": 0.9210820467469404,
+  "per_class": {
+    "person": 0.98,
+    "bicycle": 0.94,
+    "boat": 0.84,
+    "horse": 0.92
+  },
+  "confusion_matrix": [
+    [
+      49,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      47,
+      1,
+      0
+    ],
+    [
+      8,
+      0,
+      42,
+      0
+    ],
+    [
+      2,
+      2,
+      0,
+      46
+    ]
+  ],
+  "labels": [
+    "person",
+    "bicycle",
+    "boat",
+    "horse"
+  ],
+  "historical_test": {
+    "crops": 48,
+    "accuracy": 0.9166666666666666,
+    "accuracy_wilson95": [
+      0.8044669809657894,
+      0.967116243410477
+    ]
+  },
+  "limitation": "Los recortes centran el objeto; no miden el salto a escenas de vídeo. Mask R-CNN se entrenó con COCO train2017, pero ni MobileNet ni la cabeza."
+}

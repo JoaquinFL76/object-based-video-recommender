@@ -1,0 +1,17 @@
+frame,class,confidence
+1,unicycle,0.043686524
+2,moving van,0.037525885
+3,stretcher,0.041870393
+4,upright,0.06442476
+5,half track,0.38137615
+6,cinema,0.055768397
+7,half track,0.05576008
+8,television,0.06782153
+9,half track,0.15501608
+10,Mexican hairless,0.07229991
+11,bulletproof vest,0.07644989
+12,bulletproof vest,0.04746155
+13,half track,0.27657762
+14,ballplayer,0.1740566
+15,ballplayer,0.044457864
+16,ballplayer,0.06466255

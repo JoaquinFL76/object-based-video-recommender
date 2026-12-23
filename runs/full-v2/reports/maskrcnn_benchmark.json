@@ -1,0 +1,28 @@
+{
+  "config": {
+    "schema": "objects-v2.1",
+    "mobilenet_weights": "IMAGENET1K_V2",
+    "mobilenet_fps": 2,
+    "mobilenet_size": 224,
+    "mask_weights": "COCO_V1",
+    "mask_fps": 1,
+    "mask_size": [
+      320,
+      240
+    ],
+    "mask_min_size": 240,
+    "mask_max_size": 320,
+    "score_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "detections_per_image": 30,
+    "rpn_pre_nms": 300,
+    "rpn_post_nms": 100
+  },
+  "seconds_per_frame": [
+    19.76334069999939,
+    0.5773834000010538,
+    0.40924210000048333
+  ],
+  "initialization_seconds": 124.56637459999911,
+  "device": "cpu"
+}

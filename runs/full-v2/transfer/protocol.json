@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "classes": {
+    "person": 1,
+    "bicycle": 2,
+    "boat": 9,
+    "horse": 18
+  },
+  "per_class": 64,
+  "split_counts": [
+    40,
+    12,
+    12
+  ],
+  "source": "COCO 2017 validation, curated object crops; not original photographs",
+  "selection": "One largest eligible annotation per source image; globally unique image IDs; SHA256 order seed 42",
+  "eligibility": "noncrowd, bbox sides >=40px, bbox area >=2% image",
+  "optimizer": "Adam lr=0.003 weight_decay=0.0001; full batch; 60 epochs",
+  "head": "Linear(960,4); ImageNet MobileNetV3-Large V2 features frozen and eval",
+  "checkpoint": "minimum validation cross entropy; first epoch wins ties; no test selection",
+  "video_evaluation": "Exploratory four-object mean-probability vectors on historical UCF split; C by validation, no replacement of historical winner",
+  "limitations": "Crops are object-centered; video frames have multiple objects and domain shift. No claim of independent pretraining provenance."
+}

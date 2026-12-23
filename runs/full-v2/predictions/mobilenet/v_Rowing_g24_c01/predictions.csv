@@ -1,0 +1,32 @@
+frame,class,confidence
+1,pelican,0.12237056
+2,pelican,0.17712374
+3,canoe,0.22540082
+4,hippopotamus,0.18596494
+5,pelican,0.12268145
+6,black stork,0.08247022
+7,hippopotamus,0.25613815
+8,speedboat,0.2964722
+9,red-breasted merganser,0.23086523
+10,paddle,0.18931393
+11,flamingo,0.18276832
+12,hippopotamus,0.10158961
+13,flamingo,0.212929
+14,flamingo,0.10921563
+15,flamingo,0.107781574
+16,lakeside,0.08092663
+17,paddle,0.2762947
+18,hippopotamus,0.2099494
+19,paddle,0.09908476
+20,paddle,0.06821686
+21,hippopotamus,0.13074933
+22,black stork,0.14277041
+23,black stork,0.12228363
+24,paddle,0.12205284
+25,paddle,0.22058202
+26,canoe,0.07189218
+27,black stork,0.13260092
+28,black stork,0.1496249
+29,black stork,0.18440157
+30,killer whale,0.07765656
+31,black stork,0.17249799

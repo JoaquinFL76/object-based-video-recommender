@@ -1,0 +1,21 @@
+## Comparación con eventos conocidos separados
+
+Esta comparación une las fuentes relacionadas antes de dividir el catálogo. Conserva los {{ summary.clips }} clips y reduce de {{ summary.historical_components }} a {{ summary.components }} las componentes de procedencia. Las {{ summary.relations }} relaciones revisadas no cruzan particiones. Las uniones conservadoras no se presentan como identidades de evento demostradas ni garantizan ausencia de otras dependencias.
+
+La regla fija semilla {{ protocol.seed }}, rejilla C y orden de métodos antes de ajustar. La selección usa validación. Se mantienen juntas Biking g05/g11, HorseRiding g10/g11, HorseRiding g23/g24 y Rowing g03/g17, además de las uniones previas por duplicados exactos.
+
+{{ tables.partitions }}
+
+**Clasificación.** En validación empatan {{ classifier_ties | length }} representaciones en el mejor F1. La regla de orden prefijada elige {{ classifier_label }}. El resultado de prueba de otro método no cambia esa selección.
+
+{{ tables.overview }}
+
+**Recomendación.** La selección por cobertura y P@10 de validación elige {{ recommender_label }}. Se excluye la componente completa de la consulta.
+
+{{ tables.retrieval }}
+
+El intervalo exploratorio por componentes para exactitud es [{{ percent(summary.classification.accuracy_ci95[0]) }}; {{ percent(summary.classification.accuracy_ci95[1]) }}] y para P@10 [{{ percent(summary.retrieval.p10_ci95[0]) }}; {{ percent(summary.retrieval.p10_ci95[1]) }}]. La referencia mayoritaria de este experimento alcanza {{ percent(summary.majority_accuracy) }} de exactitud.
+
+**Poblaciones distintas.** El nuevo test tiene {{ summary.partition_videos.test }} vídeos frente a {{ summary.historical_test_videos }} del histórico: comparten {{ summary.test_overlap }}, incorpora {{ summary.test_added }} y retira {{ summary.test_removed }}. Las diferencias de métricas no estiman una mejora emparejada del modelo. Ambos experimentos son retrospectivos. La CLI usa el modelo final de la validación cruzada, que también mantiene juntas estas relaciones.
+
+Protocolo, rejillas, modelos y verificación: reports/event_separation_v1. Reproducción: python scripts/reproducir_estudio.py eventos.

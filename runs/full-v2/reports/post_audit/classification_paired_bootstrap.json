@@ -1,0 +1,15 @@
+{
+  "selected": "probabilities",
+  "runner_up": "confidence",
+  "split": "validation",
+  "delta_f1_macro": 0.030963587401943493,
+  "ci95": [
+    0.0,
+    0.05841269841269847
+  ],
+  "iterations": 2000,
+  "seed": 42,
+  "groups": 15,
+  "method": "Paired predictions; resample source groups within category; no refitting or test selection.",
+  "limitation": "Conditional on fitted models and historical data, not training variability."
+}

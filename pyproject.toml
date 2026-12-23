@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-learning-objects"
+version = "2.1.0"
+description = "Recomendador de vídeos basado en objetos con MobileNet y Mask R-CNN"
+requires-python = ">=3.12,<3.13"
+
+[tool.setuptools.packages.find]
+include = ["video_recommender*"]
+exclude = ["archive*", "runs*", "tests*", "data*"]
+
+[tool.setuptools.package-data]
+video_recommender = ["report_templates/*"]

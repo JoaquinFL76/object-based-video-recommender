@@ -1,0 +1,27 @@
+frame,class,confidence
+1,paddle,0.08060438
+2,tub,0.10703931
+3,paddle,0.3736343
+4,container ship,0.21813218
+5,container ship,0.13727252
+6,paddle,0.22101177
+7,container ship,0.09948993
+8,paddle,0.13222896
+9,paddle,0.13319078
+10,paddle,0.11854069
+11,gondola,0.080065675
+12,boathouse,0.0765126
+13,container ship,0.2501626
+14,boathouse,0.122243695
+15,paddle,0.10555223
+16,paddle,0.20848462
+17,tub,0.10118738
+18,paddle,0.13243285
+19,dam,0.090796284
+20,container ship,0.121123046
+21,paddle,0.22983432
+22,container ship,0.41400102
+23,container ship,0.47714972
+24,sea lion,0.30232662
+25,container ship,0.7393248
+26,container ship,0.70653176

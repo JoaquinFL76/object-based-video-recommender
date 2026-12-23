@@ -1,0 +1,69 @@
+{
+  "reviewer": "No independent human review",
+  "encoder": "Frozen MobileNetV3 Large IMAGENET1K_V2; 960-dimensional average-pooled features",
+  "sampling": "First and middle thumbnail per clip; maximum of four cross-thumbnail cosines",
+  "cross_split_video_pairs": 54542,
+  "thumbnails": 866,
+  "automatic_rule": "Ranking for inspection, not a validated duplicate detector; no universal cosine cutoff.",
+  "reviewed": [
+    {
+      "groups": [
+        "Biking_g05",
+        "Biking_g11"
+      ],
+      "status": "visually_near_identical",
+      "reason": "Two previously documented near-identical frame pairs."
+    },
+    {
+      "groups": [
+        "HorseRiding_g23",
+        "HorseRiding_g24"
+      ],
+      "status": "probable_shared_event_or_source",
+      "reason": "White horse, rider clothing and beach visually consistent; not proof of identical files."
+    },
+    {
+      "groups": [
+        "Rowing_g03",
+        "Rowing_g17"
+      ],
+      "status": "possible_shared_broadcast_or_event",
+      "reason": "Broadcast logo and regatta views resemble each other; logo alone does not identify an event."
+    },
+    {
+      "groups": [
+        "Biking_g06",
+        "Biking_g12"
+      ],
+      "status": "unresolved_candidate",
+      "reason": "High embedding cosine; no independent provenance confirmation."
+    },
+    {
+      "groups": [
+        "Biking_g15",
+        "Biking_g17"
+      ],
+      "status": "unresolved_candidate",
+      "reason": "High embedding cosine; no independent provenance confirmation."
+    },
+    {
+      "groups": [
+        "HorseRiding_g10",
+        "HorseRiding_g11"
+      ],
+      "status": "conservative_prior_candidate",
+      "reason": "Already included in the previous conservative sensitivity."
+    }
+  ],
+  "operational_conservative_group_links": [
+    [
+      "HorseRiding_g23",
+      "HorseRiding_g24"
+    ],
+    [
+      "Rowing_g03",
+      "Rowing_g17"
+    ]
+  ],
+  "limitation": "Thumbnails and embeddings do not prove event identity or absence of other dependencies. Sensitivity exclusions are conservative and post hoc. Historical test is not blind."
+}

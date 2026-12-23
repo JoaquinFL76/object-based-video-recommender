@@ -1,0 +1,10 @@
+{
+  "run_id": "full-v2",
+  "threshold": 0.26395941508857634,
+  "threshold_fixed_before_download": true,
+  "negatives": 30,
+  "warned": 15,
+  "test_videos": 86,
+  "test_false_alarms": 0,
+  "median_max_probability": 0.5716664791107178
+}

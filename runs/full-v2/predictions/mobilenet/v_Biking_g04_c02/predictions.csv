@@ -1,0 +1,13 @@
+frame,class,confidence
+1,window screen,0.07023201
+2,motor scooter,0.07066559
+3,moped,0.55345654
+4,moped,0.54193854
+5,bicycle-built-for-two,0.20049696
+6,stretcher,0.28283826
+7,bicycle-built-for-two,0.8975187
+8,bicycle-built-for-two,0.78692085
+9,indigo bunting,0.06531858
+10,bicycle-built-for-two,0.08715366
+11,tank,0.07113186
+12,bicycle-built-for-two,0.026407322

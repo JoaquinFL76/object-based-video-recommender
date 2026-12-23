@@ -1,0 +1,70 @@
+{
+  "schema": "event-separation-v1",
+  "run_id": "full-v2",
+  "seed": 42,
+  "C_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "method_order": [
+    "frequency",
+    "confidence",
+    "probabilities",
+    "confidence_1fps",
+    "mask_confidence",
+    "mask_area"
+  ],
+  "relations": [
+    {
+      "groups": [
+        "Biking_g05",
+        "Biking_g11"
+      ],
+      "basis": "coincidencia visual confirmada"
+    },
+    {
+      "groups": [
+        "HorseRiding_g10",
+        "HorseRiding_g11"
+      ],
+      "basis": "evento similar; unión conservadora ya revisada"
+    },
+    {
+      "groups": [
+        "HorseRiding_g23",
+        "HorseRiding_g24"
+      ],
+      "basis": "posible fuente o evento compartido; unión conservadora"
+    },
+    {
+      "groups": [
+        "Rowing_g03",
+        "Rowing_g17"
+      ],
+      "basis": "posible fuente o evento compartido; unión conservadora"
+    }
+  ],
+  "created_at": "2026-12-03T05:32:06.182323+00:00",
+  "retrospective": true,
+  "external_test": false,
+  "human_evaluation": "pending",
+  "interpretation": "Nueva partición de datos ya observados, no prueba ciega ni estimación emparejada con el test histórico",
+  "selection_rule": "Clasificación: F1 macro; recuperación: cobertura y P@10 de validación; menor C y orden fijo resuelven empates",
+  "sources": {
+    "runs/full-v2/manifest.csv": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+    "runs/full-v2/selection.json": "b42a4d58c4fdc19f9f10659b78dd981c197d94382ca836803b769546c1287b5f",
+    "runs/full-v2/reports/near_duplicates_visual_review.json": "c766aac01f05cba458efdc6f8fb914f9f728d48c248dcf169e925e7b92de85dc",
+    "runs/full-v2/reports/post_audit/semantic_review.json": "ea05db898187bee7acb4db58b70b7a4e14a28dd0e3f35fcd207e7478ddc8414b",
+    "video_recommender/event_study.py": "32ea82f9c9a4fb8dc9b05361a450b274d1279136d6df00c0a7a46295fb098430",
+    "video_recommender/core.py": "89d61b4ac9ce4a274b9dc9ad0a562714ebe809d913bca7c52eb93f3aae6266f9",
+    "video_recommender/modeling.py": "53eb84318e6b9aee288a21300dcee84ccff65a7afaf3f1754d50f485c7268d53",
+    "video_recommender/inference.py": "69a4498657bc528e637d74575e06a1cf7f9a18656725b293a3ccf1e2d9a57a4b",
+    "runs/full-v2/features/frequency.npz": "68f944475fc24a51b8d63f996ea71a84867cd3a24652861b560a11e72c047089",
+    "runs/full-v2/features/confidence.npz": "03adb5092c15ed6242aefdd44833e03192b7f68007b181c065ab10a947032223",
+    "runs/full-v2/features/probabilities.npz": "46b266f30f0c1364eece7a365c8afcf6b507b6494a42035cb0b1c7c785586d94",
+    "runs/full-v2/features/confidence_1fps.npz": "403c6ef81a70362fa1e820951a3e3e705be7b3119bf3b868500eed78577c2422",
+    "runs/full-v2/features/mask_confidence.npz": "aa299aa9347ca9391318a9aabeebbe628e7366bd820bacdd78913fd878ada1f1",
+    "runs/full-v2/features/mask_area.npz": "e73e5ee0a9fb932a90fed494d9e0b7983eba1878591be34020cd96a1a7aea0b2"
+  }
+}

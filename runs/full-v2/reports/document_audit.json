@@ -1,0 +1,13 @@
+{
+  "run_id": "full-v2",
+  "structural_status": "passed",
+  "html_thumbnails": 433,
+  "methods": 6,
+  "test_queries_per_method": 86,
+  "notebook_executed_code_cells": 44,
+  "notebook_image_outputs": 20,
+  "human_review_pairs": 74,
+  "human_review_status": "pending",
+  "browser_visual_inspection": false,
+  "pdf_visual_review": "See pdf_visual_qa.json"
+}

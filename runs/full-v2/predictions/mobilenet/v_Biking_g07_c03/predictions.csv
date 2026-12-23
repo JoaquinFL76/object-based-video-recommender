@@ -1,0 +1,28 @@
+frame,class,confidence
+1,jinrikisha,0.11879218
+2,bicycle-built-for-two,0.13840242
+3,lakeside,0.20099513
+4,mountain bike,0.2513073
+5,mountain bike,0.14848515
+6,jinrikisha,0.15986402
+7,oxcart,0.22282597
+8,unicycle,0.268342
+9,oxcart,0.15869176
+10,oxcart,0.14150743
+11,alp,0.12575848
+12,oxcart,0.18757527
+13,horse cart,0.08179374
+14,oxcart,0.19613518
+15,oxcart,0.29673824
+16,unicycle,0.32875925
+17,bicycle-built-for-two,0.1274059
+18,horse cart,0.1405258
+19,horse cart,0.07716721
+20,lakeside,0.10041202
+21,unicycle,0.310534
+22,unicycle,0.1611056
+23,unicycle,0.13649164
+24,alp,0.14059074
+25,unicycle,0.19339782
+26,unicycle,0.11841682
+27,mountain bike,0.3119184

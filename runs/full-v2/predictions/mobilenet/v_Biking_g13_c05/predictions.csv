@@ -1,0 +1,17 @@
+frame,class,confidence
+1,bow,0.11945869
+2,Bouvier des Flandres,0.041135993
+3,prison,0.04075631
+4,Bouvier des Flandres,0.0923837
+5,bicycle-built-for-two,0.28712043
+6,Bouvier des Flandres,0.29718176
+7,Bouvier des Flandres,0.07916746
+8,stretcher,0.0929676
+9,bicycle-built-for-two,0.43820572
+10,bicycle-built-for-two,0.32139337
+11,stretcher,0.15815356
+12,bicycle-built-for-two,0.3987708
+13,horse cart,0.13597322
+14,jinrikisha,0.057030227
+15,triumphal arch,0.08718651
+16,steel drum,0.13856682

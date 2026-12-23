@@ -1,0 +1,7 @@
+video_id,category,split,frames_old,frames_new,count_equal,decoded_pixels_identical,max_dhash_distance,probability_max_abs_delta
+v_Biking_g01_c01,Biking,test,10,10,True,True,0,0.0
+v_Biking_g04_c01,Biking,train,16,16,True,True,0,0.0
+v_HorseRiding_g01_c01,HorseRiding,test,16,16,True,True,0,0.0
+v_HorseRiding_g04_c01,HorseRiding,train,13,13,True,True,0,0.0
+v_Rowing_g01_c01,Rowing,test,28,28,True,True,0,0.0
+v_Rowing_g04_c01,Rowing,train,21,21,True,True,0,0.0

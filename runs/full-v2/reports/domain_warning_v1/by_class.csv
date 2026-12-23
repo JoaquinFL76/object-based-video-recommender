@@ -1,0 +1,4 @@
+category,videos,warned,median_cosine,median_max_probability
+Kayaking,10,0,0.713357735057609,0.99322957
+SkateBoarding,10,5,0.31311073998143263,0.595579
+PlayingGuitar,10,10,0.021070767891737223,0.43772084

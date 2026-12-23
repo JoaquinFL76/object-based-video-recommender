@@ -1,0 +1,19 @@
+{
+  "files": {
+    "classification_paired_bootstrap.json": "da7918e1295c588826ca39425566c7f44fd60f8e28f57914a4e5f654f2b3686f",
+    "frame_cache_full_audit.csv": "ce60b487773a201e0944bcea5772d30c1cbc757cfbc4012adac914f6d36b544e",
+    "frame_cache_full_audit.json": "6230ffedf2d4b7d22d33f289bacf647e2d19c1a88095ac14f60de77ece82d60c",
+    "near_duplicates_embeddings_all_pairs.csv": "6587bbd209ca69b02a5224d3c40907e35ae54cca0129f328586b4e9f659c24f5",
+    "near_duplicates_embeddings_candidates.csv": "226279d31e70e44a210e3832fdf3b716229c8ee276d36f38a02c0a3e71ad24f1",
+    "paired_bootstrap.json": "bde033364e983d818762f60c1ca070e8fc96767e70b5ee36bd03429f034cf4ef",
+    "retrieval_queries.json": "ccc71bf5171ded76b2b0e18377c6384b3343aac7d79bd761bbc15d5e38a468a2",
+    "retrieval_variants.csv": "a51d45cfedd6c4c872897ca064ebbf4cabed86a9a63a435cd4f5a54f60375417",
+    "semantic_embeddings.npz": "b9bb01d7d917fc0ae8b79c678874058333edcf9638e2ea1d8f59c72afa7e6053",
+    "semantic_review.json": "ea05db898187bee7acb4db58b70b7a4e14a28dd0e3f35fcd207e7478ddc8414b",
+    "transfer_category_means.csv": "368a1138bcd21becf2224e1bf19886ea411bdb4d33ea3bab67441fa8aad46755",
+    "transfer_diagnostics.json": "84cf36330d18950088671f940a3275dd10d668a4a3abcfe47c9d0c33fcd3600d"
+  },
+  "historical_models_changed": false,
+  "human_evaluation": "pending",
+  "external_test": "pending"
+}

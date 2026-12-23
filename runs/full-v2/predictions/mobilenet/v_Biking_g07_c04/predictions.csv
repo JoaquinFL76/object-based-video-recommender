@@ -1,0 +1,21 @@
+frame,class,confidence
+1,lakeside,0.2511301
+2,bicycle-built-for-two,0.18599832
+3,lakeside,0.1171343
+4,bicycle-built-for-two,0.12391111
+5,oxcart,0.21735273
+6,lakeside,0.14051239
+7,horse cart,0.10991494
+8,submarine,0.0647867
+9,lakeside,0.12755585
+10,Gordon setter,0.093852736
+11,bicycle-built-for-two,0.44123334
+12,bicycle-built-for-two,0.6500216
+13,bicycle-built-for-two,0.27782103
+14,unicycle,0.28833064
+15,unicycle,0.16372177
+16,unicycle,0.32598886
+17,mountain bike,0.23927958
+18,mountain bike,0.3143145
+19,bicycle-built-for-two,0.33151436
+20,bicycle-built-for-two,0.34268525

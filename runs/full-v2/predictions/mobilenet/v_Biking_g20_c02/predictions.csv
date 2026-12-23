@@ -1,0 +1,24 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.21968094
+2,Great Dane,0.29854003
+3,moped,0.119809516
+4,bicycle-built-for-two,0.14737032
+5,moped,0.09425217
+6,bicycle-built-for-two,0.1917526
+7,bicycle-built-for-two,0.11852308
+8,oboe,0.08739614
+9,bassoon,0.12755123
+10,moped,0.09972915
+11,bicycle-built-for-two,0.13237444
+12,unicycle,0.3201158
+13,bicycle-built-for-two,0.24493381
+14,tricycle,0.22641613
+15,tricycle,0.22401552
+16,tricycle,0.25387743
+17,bicycle-built-for-two,0.4682071
+18,unicycle,0.27460685
+19,bicycle-built-for-two,0.28756604
+20,bicycle-built-for-two,0.21949601
+21,bicycle-built-for-two,0.18647832
+22,bicycle-built-for-two,0.28875962
+23,moped,0.214363

@@ -1,0 +1,26 @@
+frame,class,confidence
+1,go-kart,0.07615494
+2,unicycle,0.11099352
+3,tricycle,0.2015301
+4,tricycle,0.0861181
+5,dogsled,0.09091195
+6,unicycle,0.4330419
+7,tricycle,0.49437293
+8,tricycle,0.5408959
+9,tricycle,0.6062419
+10,unicycle,0.35670006
+11,tricycle,0.26687548
+12,tricycle,0.3705759
+13,tricycle,0.10181504
+14,maze,0.21958162
+15,puck,0.13456842
+16,go-kart,0.18008149
+17,go-kart,0.06193221
+18,sundial,0.17121138
+19,sundial,0.14998662
+20,sundial,0.16966636
+21,patio,0.13163233
+22,patio,0.08205735
+23,pot,0.07619651
+24,Great Pyrenees,0.05131989
+25,bathtub,0.093251295

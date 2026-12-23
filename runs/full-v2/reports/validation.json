@@ -1,0 +1,133 @@
+{
+  "run_id": "full-v2",
+  "validated_at": "2026-12-20T10:49:23.046721+01:00",
+  "technical_validation": "passed",
+  "delivery_ready": true,
+  "videos": 433,
+  "counts": {
+    "HorseRiding": 164,
+    "Rowing": 137,
+    "Biking": 132
+  },
+  "source_files_checked": 433,
+  "images_checked": 11567,
+  "frame_counts": {
+    "mobilenet": 7693,
+    "maskrcnn": 3874
+  },
+  "instances": 9829,
+  "prediction_contracts_verified": 433,
+  "models_verified": 6,
+  "sensitivity_models_verified": 24,
+  "retrieval_queries_verified": 516,
+  "notebook_executed": true,
+  "notebook_code_cells": 44,
+  "notebook_errors": 0,
+  "qualitative_status": "complete",
+  "portable_package": false,
+  "transfer_bonus": {
+    "status": "passed",
+    "crops": 256,
+    "video_vectors": 433,
+    "retrieval_queries": 86,
+    "frozen_encoder_verified": true,
+    "human_status": "pending_human_input",
+    "human_judgments": 0
+  },
+  "historical_test_already_inspected": true,
+  "selected_classifier": "probabilities",
+  "selected_recommender": "probabilities",
+  "source_provenance": {
+    "vision": {
+      "source": "vision.py",
+      "status": "historical_source_with_reviewed_runtime",
+      "historical_sha256": "9db688f36c8a0cda3fdaae752f4464bccc9cda3d0a66f16845d6a878fb5d8253",
+      "current_sha256": "0c0d19539562218b2c7495e2b09be7a39d1739e726f8068e192a0e6c60ad9048"
+    },
+    "transfer": {
+      "source": "transfer.py",
+      "status": "historical_source_with_reviewed_runtime",
+      "historical_sha256": "7ca212fc43a2bb322b0c8e7ae5a31c8e323d32c1b0be4f9fc9ae48b7c47d84ce",
+      "current_sha256": "ffa423bce825f80e5ef2cc991f774199787c97aa548d8ab8e0ffe5a7e3ec5d44"
+    }
+  },
+  "human_evaluation": "pending",
+  "external_test": {
+    "status": "passed",
+    "videos": 69,
+    "accuracy": 0.7971014492753623,
+    "accuracy_ci95_by_author": [
+      0.7041872858774266,
+      0.8840579710144928
+    ],
+    "f1_macro": 0.7976081212626895,
+    "p10": 0.7710144927536231,
+    "domain_warnings": 5,
+    "record": "external_test_v1/protocol.json",
+    "initial_proposal": "external_evaluation_protocol.json",
+    "deviations": "external_test_v1_desviaciones.json"
+  },
+  "scientific_independence": "historical_test_already_inspected",
+  "post_audit": {
+    "status": "passed",
+    "rankings_verified": 2232,
+    "frame_cache_equivalence_videos": 433,
+    "semantic_candidates_are_not_proven_duplicates": true,
+    "human_evaluation": "pending",
+    "external_test": "pending"
+  },
+  "pedagogical_diagnostics": {
+    "status": "passed",
+    "illustrative_frames": 3,
+    "figures_verified": 2,
+    "new_evaluation": false
+  },
+  "event_separation": {
+    "status": "passed",
+    "components": 69,
+    "relations": 4,
+    "known_relations_crossing_splits": 0,
+    "classifier": "frequency",
+    "recommender": "probabilities",
+    "test_overlap": 34,
+    "test_added": 58,
+    "test_removed": 52
+  },
+  "grouped_cv": {
+    "run_id": "full-v2",
+    "classifier": "probabilities",
+    "C": 100.0,
+    "recommender": "probabilities"
+  },
+  "domain_warning": {
+    "status": "passed",
+    "run_id": "full-v2",
+    "threshold": 0.26395941508857634,
+    "threshold_fixed_before_download": true,
+    "negatives": 30,
+    "warned": 15,
+    "test_videos": 86,
+    "test_false_alarms": 0,
+    "median_max_probability": 0.5716664791107178
+  },
+  "nested_evaluation": {
+    "status": "passed",
+    "videos": 347,
+    "components": 56,
+    "outer_folds": 5,
+    "inner_fits": 2250,
+    "test_used": false,
+    "final_model_changed": false
+  },
+  "transfer_confirmation": {
+    "status": "passed",
+    "crops": 200,
+    "correct": 184,
+    "accuracy": 0.92,
+    "accuracy_wilson95": [
+      0.8740105113029428,
+      0.9501594142951284
+    ],
+    "f1_macro": 0.9210820467469404
+  }
+}

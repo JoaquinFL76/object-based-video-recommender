@@ -1,0 +1,27 @@
+frame,class,confidence
+1,oboe,0.1264385
+2,airship,0.09151471
+3,ballpoint,0.09088584
+4,syringe,0.113888554
+5,syringe,0.09635556
+6,ballpoint,0.079305716
+7,ballpoint,0.06836854
+8,ballpoint,0.059475686
+9,ballpoint,0.08074382
+10,ballpoint,0.080540396
+11,assault rifle,0.09160996
+12,oboe,0.20285626
+13,oboe,0.0601142
+14,airship,0.08052816
+15,oboe,0.04527967
+16,rifle,0.09825782
+17,rifle,0.15646926
+18,syringe,0.24081764
+19,lakeside,0.07929563
+20,lakeside,0.10213027
+21,syringe,0.0858662
+22,airship,0.14432773
+23,syringe,0.11994083
+24,web site,0.07152827
+25,web site,0.07267487
+26,airship,0.057185806

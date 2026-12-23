@@ -1,0 +1,24 @@
+frame,class,confidence
+1,speedboat,0.28910545
+2,speedboat,0.27700382
+3,speedboat,0.4765994
+4,seashore,0.22111456
+5,seashore,0.16460697
+6,speedboat,0.40178686
+7,speedboat,0.13895912
+8,dam,0.07028972
+9,speedboat,0.30716723
+10,speedboat,0.48609346
+11,grey whale,0.14648381
+12,speedboat,0.2719098
+13,killer whale,0.07445915
+14,speedboat,0.25193745
+15,speedboat,0.119961
+16,submarine,0.31908348
+17,grey whale,0.15995838
+18,grey whale,0.23322897
+19,submarine,0.58839583
+20,speedboat,0.38228253
+21,submarine,0.20640957
+22,speedboat,0.41040385
+23,speedboat,0.63200885

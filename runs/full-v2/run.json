@@ -1,0 +1,30 @@
+{
+  "run_id": "full-v2",
+  "schema": "objects-v2.1",
+  "mode": "full",
+  "created_at": "2026-10-18T13:50:53.214843+02:00",
+  "seed": 42,
+  "vision": {
+    "schema": "objects-v2.1",
+    "mobilenet_weights": "IMAGENET1K_V2",
+    "mobilenet_fps": 2,
+    "mobilenet_size": 224,
+    "mask_weights": "COCO_V1",
+    "mask_fps": 1,
+    "mask_size": [
+      320,
+      240
+    ],
+    "mask_min_size": 240,
+    "mask_max_size": 320,
+    "score_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "detections_per_image": 30,
+    "rpn_pre_nms": 300,
+    "rpn_post_nms": 100
+  },
+  "manifest_sha256": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+  "extractor_sha256": "9db688f36c8a0cda3fdaae752f4464bccc9cda3d0a66f16845d6a878fb5d8253",
+  "evaluation_status": "Retrospective comparison: the historical test was inspected in v1; selection uses validation only.",
+  "delivery_portable": true
+}

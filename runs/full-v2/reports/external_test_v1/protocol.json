@@ -1,0 +1,31 @@
+{
+  "run_id": "full-v2",
+  "created_at": "2026-12-09T21:08:39.751926+00:00",
+  "status": "frozen_before_predictions",
+  "source": "Wikimedia Commons, licencias libres; selección por reglas fijadas (descargas_propuestas/seleccionar_externos.py)",
+  "videos": 69,
+  "per_category": {
+    "Biking": 30,
+    "HorseRiding": 20,
+    "Rowing": 19
+  },
+  "independent_authors": {
+    "Biking": 26,
+    "HorseRiding": 17,
+    "Rowing": 17
+  },
+  "labels": "Confirmadas por el autor mirando el segmento, antes de cualquier predicción; no por un revisor independiente",
+  "segment_rule": "10 s desde el segundo 2; vídeos de 5 a 14 s completos",
+  "model": "Modelo final de la CLI (validación cruzada agrupada), sin cambios",
+  "model_sha256": "dd77f019eac444e906d241c2a78a01794bebe12131e3562f64ce3e384522b0d0",
+  "catalogue": "Los 433 vídeos de UCF101 del catálogo; los vídeos externos no se añaden",
+  "metrics": [
+    "exactitud y F1 macro",
+    "matriz de confusión",
+    "P@10 por categoría con el catálogo de 433",
+    "intervalo bootstrap por autor",
+    "avisos de fuera de dominio"
+  ],
+  "stop_rule": "No se ajustan modelo, umbral, inclusión ni segmentos después de ver predicciones; se informan todos los fallos",
+  "list_sha256": "ddff6a96f41e53fafcfefc4f12934090763d48353bbfc9fffda8154aa5767a2e"
+}

@@ -1,0 +1,13 @@
+frame,class,confidence
+1,unicycle,0.20299605
+2,bicycle-built-for-two,0.39053935
+3,jinrikisha,0.42545027
+4,bicycle-built-for-two,0.23179582
+5,stretcher,0.26970676
+6,jinrikisha,0.3991638
+7,jinrikisha,0.28525668
+8,jinrikisha,0.45640326
+9,jinrikisha,0.6108231
+10,jinrikisha,0.11432441
+11,streetcar,0.09397197
+12,jinrikisha,0.11887509

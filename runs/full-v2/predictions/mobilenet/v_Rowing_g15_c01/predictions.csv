@@ -1,0 +1,63 @@
+frame,class,confidence
+1,paddle,0.2747581
+2,paddle,0.38910896
+3,swimming trunks,0.10526776
+4,swimming trunks,0.12797
+5,paddle,0.20442005
+6,canoe,0.22644798
+7,maillot tank suit,0.15553832
+8,swimming trunks,0.115387924
+9,swimming trunks,0.21978843
+10,canoe,0.27645645
+11,paddle,0.24554642
+12,paddle,0.1272238
+13,Ibizan hound,0.06283481
+14,swimming trunks,0.16761522
+15,paddle,0.19176248
+16,paddle,0.35719022
+17,paddle,0.31903836
+18,swimming trunks,0.0900908
+19,canoe,0.10121
+20,paddle,0.28305522
+21,paddle,0.19297709
+22,paddle,0.33945757
+23,bikini,0.08145135
+24,paddle,0.20208228
+25,swimming trunks,0.23810133
+26,paddle,0.20543274
+27,paddle,0.11264629
+28,swimming trunks,0.08457764
+29,paddle,0.1106494
+30,paddle,0.21442853
+31,paddle,0.38863865
+32,swimming trunks,0.13712256
+33,paddle,0.30751163
+34,paddle,0.3010374
+35,paddle,0.36374032
+36,swimming trunks,0.09409773
+37,maillot tank suit,0.13728249
+38,paddle,0.32695583
+39,paddle,0.12418726
+40,paddle,0.35466185
+41,swimming trunks,0.05669297
+42,swimming trunks,0.13190039
+43,canoe,0.1768511
+44,paddle,0.15724877
+45,paddle,0.3813104
+46,swimming trunks,0.08849796
+47,paddle,0.23879182
+48,paddle,0.11999821
+49,bathing cap,0.09214529
+50,neck brace,0.1533178
+51,maillot tank suit,0.07594425
+52,canoe,0.23453593
+53,submarine,0.11884006
+54,paddle,0.39459583
+55,neck brace,0.047337033
+56,vizsla,0.121086255
+57,paddle,0.12326068
+58,paddle,0.19216928
+59,paddle,0.23524086
+60,swimming trunks,0.08730953
+61,canoe,0.1793254
+62,canoe,0.16592269

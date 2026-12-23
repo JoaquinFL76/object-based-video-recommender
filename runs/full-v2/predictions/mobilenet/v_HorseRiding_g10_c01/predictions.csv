@@ -1,0 +1,14 @@
+frame,class,confidence
+1,geyser,0.07546279
+2,park bench,0.08583985
+3,worm fence,0.031317938
+4,television,0.07006452
+5,worm fence,0.052930325
+6,geyser,0.03941876
+7,llama,0.05623479
+8,worm fence,0.05715749
+9,worm fence,0.06393653
+10,worm fence,0.0747766
+11,horizontal bar,0.06235746
+12,parallel bars,0.14762025
+13,parallel bars,0.106893614

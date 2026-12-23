@@ -1,0 +1,28 @@
+frame,class,confidence
+1,cliff,0.2445975
+2,mountain bike,0.53406817
+3,mountain bike,0.31316715
+4,black stork,0.07979102
+5,platypus,0.04837265
+6,black stork,0.20612781
+7,mountain bike,0.3885062
+8,mountain bike,0.42924905
+9,jinrikisha,0.15651096
+10,mountain bike,0.14961468
+11,mountain bike,0.35003352
+12,mountain bike,0.45393422
+13,mountain bike,0.24196826
+14,mountain bike,0.405898
+15,bicycle-built-for-two,0.20561492
+16,unicycle,0.3034143
+17,unicycle,0.29782757
+18,mountain bike,0.23529021
+19,bicycle-built-for-two,0.1481369
+20,mountain bike,0.46538076
+21,mountain bike,0.4027723
+22,mountain bike,0.14218846
+23,mountain bike,0.4982593
+24,mountain bike,0.23069233
+25,mountain bike,0.50058705
+26,mountain bike,0.52192384
+27,mountain bike,0.28724116

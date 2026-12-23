@@ -1,0 +1,17 @@
+frame,class,confidence
+1,stretcher,0.08405869
+2,unicycle,0.042695783
+3,unicycle,0.13226655
+4,stretcher,0.328384
+5,bicycle-built-for-two,0.7908399
+6,unicycle,0.10466034
+7,bicycle-built-for-two,0.21938077
+8,bicycle-built-for-two,0.3511935
+9,stretcher,0.2922601
+10,bicycle-built-for-two,0.2723406
+11,tank,0.03553135
+12,amphibian,0.093813024
+13,television,0.1782801
+14,dogsled,0.084479295
+15,barrow,0.08838278
+16,steel drum,0.05194017

@@ -1,0 +1,41 @@
+frame,class,confidence
+1,web site,0.24381392
+2,web site,0.27059805
+3,web site,0.21302365
+4,web site,0.27608514
+5,web site,0.34604752
+6,web site,0.38497272
+7,web site,0.27417567
+8,web site,0.2875338
+9,web site,0.41769224
+10,speedboat,0.117073
+11,rule,0.08905527
+12,seashore,0.12812065
+13,lakeside,0.13326977
+14,web site,0.11054478
+15,web site,0.13155001
+16,web site,0.21322437
+17,web site,0.19263172
+18,web site,0.14027391
+19,web site,0.11541517
+20,web site,0.14593141
+21,lakeside,0.15014482
+22,web site,0.096575424
+23,television,0.07409957
+24,web site,0.16761257
+25,web site,0.15789934
+26,web site,0.12294435
+27,web site,0.16028993
+28,web site,0.15716486
+29,web site,0.1151935
+30,flute,0.089121185
+31,syringe,0.057385433
+32,seashore,0.13857505
+33,web site,0.08323494
+34,rule,0.11180732
+35,flute,0.15216713
+36,lakeside,0.19467913
+37,rule,0.08422534
+38,flute,0.22525503
+39,flute,0.19363147
+40,lakeside,0.13983352

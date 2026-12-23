@@ -1,0 +1,13 @@
+frame,class,confidence
+1,Arabian camel,0.1755699
+2,Arabian camel,0.27488667
+3,oxcart,0.26643798
+4,ox,0.1787828
+5,Arabian camel,0.09104161
+6,oxcart,0.22771597
+7,oxcart,0.2881403
+8,oxcart,0.115402564
+9,tank,0.12373142
+10,maze,0.05139095
+11,cliff,0.14138663
+12,lumbermill,0.18126662

@@ -1,0 +1,12 @@
+frame,class,confidence
+1,syringe,0.067082934
+2,syringe,0.100474425
+3,safe,0.082716614
+4,syringe,0.11646398
+5,switch,0.10377543
+6,washbasin,0.0765708
+7,washbasin,0.05103351
+8,syringe,0.34107816
+9,syringe,0.17260924
+10,trimaran,0.3389106
+11,trimaran,0.2045529

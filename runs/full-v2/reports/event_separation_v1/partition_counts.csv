@@ -1,0 +1,10 @@
+category,split,videos,components,original_groups
+Biking,test,30,5,5
+Biking,train,69,12,14
+Biking,validation,33,5,6
+HorseRiding,test,33,5,5
+HorseRiding,train,96,13,15
+HorseRiding,validation,35,5,5
+Rowing,test,29,5,5
+Rowing,train,81,14,15
+Rowing,validation,27,5,5

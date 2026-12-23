@@ -1,0 +1,12 @@
+frame,class,confidence
+1,Arabian camel,0.117798746
+2,oxcart,0.16568686
+3,Arabian camel,0.29499364
+4,oxcart,0.3198068
+5,llama,0.1894444
+6,oxcart,0.48967633
+7,borzoi,0.14102998
+8,oxcart,0.35892308
+9,borzoi,0.1178771
+10,racer,0.1366899
+11,trailer truck,0.082969785

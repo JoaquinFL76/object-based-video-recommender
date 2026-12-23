@@ -1,0 +1,16 @@
+category,video_a,video_b,split_a,split_b,min_distance,two_distinct_matches_le10,flagged,frame_a,frame_b
+Biking,v_Biking_g05_c07,v_Biking_g11_c02,validation,train,2,True,True,000006.jpg,000006.jpg
+Biking,v_Biking_g05_c06,v_Biking_g11_c01,validation,train,3,True,True,000004.jpg,000004.jpg
+HorseRiding,v_HorseRiding_g10_c03,v_HorseRiding_g11_c05,train,validation,31,False,False,000007.jpg,000009.jpg
+Rowing,v_Rowing_g01_c01,v_Rowing_g03_c03,test,validation,40,False,False,000011.jpg,000025.jpg
+Rowing,v_Rowing_g22_c02,v_Rowing_g25_c05,validation,train,42,False,False,000005.jpg,000007.jpg
+Rowing,v_Rowing_g01_c01,v_Rowing_g25_c03,test,train,44,False,False,000005.jpg,000004.jpg
+Rowing,v_Rowing_g01_c01,v_Rowing_g02_c06,test,validation,45,False,False,000004.jpg,000001.jpg
+Rowing,v_Rowing_g01_c01,v_Rowing_g22_c02,test,validation,45,False,False,000004.jpg,000005.jpg
+Biking,v_Biking_g12_c03,v_Biking_g23_c03,validation,train,56,False,False,000002.jpg,000004.jpg
+HorseRiding,v_HorseRiding_g01_c05,v_HorseRiding_g13_c03,test,train,56,False,False,000008.jpg,000008.jpg
+Biking,v_Biking_g23_c02,v_Biking_g24_c05,train,validation,58,False,False,000006.jpg,000005.jpg
+Biking,v_Biking_g23_c02,v_Biking_g24_c07,train,validation,58,False,False,000031.jpg,000002.jpg
+HorseRiding,v_HorseRiding_g09_c03,v_HorseRiding_g10_c06,test,train,59,False,False,000007.jpg,000001.jpg
+HorseRiding,v_HorseRiding_g10_c05,v_HorseRiding_g11_c03,train,validation,59,False,False,000012.jpg,000006.jpg
+HorseRiding,v_HorseRiding_g02_c02,v_HorseRiding_g24_c03,validation,test,62,False,False,000008.jpg,000004.jpg

@@ -1,0 +1,29 @@
+### Evaluación anidada del proceso de selección
+
+Se comprueba el procedimiento completo con {{ summary.outer_folds }} pliegues externos y {{ summary.inner_folds }} internos con {{ summary.inner_repeats }} repeticiones, sólo en los {{ summary.videos }} vídeos de desarrollo y sus {{ summary.components }} componentes conocidas. Cada decisión de representación y C usa únicamente los pliegues internos. El pliegue externo queda fuera del ajuste y de la selección; cada clip recibe una predicción externa. El nivel interno reproduce los pliegues, repeticiones, rejilla y criterio de la selección final. Se realizaron {{ number(summary.inner_fits,0) }} ajustes internos. Semillas, rejilla y criterio se guardaron antes de ejecutar.
+
+{{ tables.classification }}
+
+**Concentración de errores:** {{ error_reading }}.
+
+{{ tables.errors }}
+
+{{ tables.folds }}
+
+La interpretación de la meseta de C se presenta junto a su rejilla en la memoria, apartado de selección final.
+
+**Estabilidad de la selección interna:** {{ stability }}. No se convierte el valor más frecuente en una nueva elección de C para la CLI: estos modelos se han ajustado con menos datos, aunque el criterio interno sea el mismo. El modelo final conserva la regla ya fijada.
+
+El intervalo exploratorio por componentes para exactitud es [{{ percent(summary.classification.accuracy_ci95[0]) }}; {{ percent(summary.classification.accuracy_ci95[1]) }}]. Se remuestrean las predicciones externas ya obtenidas: no incorpora la variación de reentrenar y los modelos de pliegues comparten datos de ajuste. No es un intervalo confirmatorio de generalización.
+
+Este análisis evita puntuar una decisión en los mismos pliegues usados para tomarla. Sigue siendo retrospectivo, con decisiones y datos ya explorados. No usa los 86 vídeos de test histórico y no cambia el modelo final ni su evaluación. Las selecciones de los cinco pliegues y todas las predicciones se muestran en el cuaderno; archivos: reports/nested_selection_v1.
+
+### Diversidad de recomendaciones sin cambiar el criterio de similitud
+
+En las mismas consultas externas se compara el top-10 por coseno con un límite fijado de un clip por componente conocida. El método de representación se elige dentro de cada pliegue; ambos catálogos contienen sólo el entrenamiento externo y excluyen la fuente de la consulta. La categoría se usa para medir, nunca para ordenar.
+
+{{ tables.diversity }}
+
+La diferencia pareada de P@10, diversificado menos base, es {{ number(summary.diversity_p10_difference * 100) }} puntos porcentuales, con intervalo exploratorio por componentes [{{ number(summary.diversity_difference_ci95[0] * 100) }}; {{ number(summary.diversity_difference_ci95[1] * 100) }}]. Se aplica el mismo remuestreo a ambas variantes. Esta comparación cuantifica el intercambio entre redundancia y coincidencia de categoría; no demuestra mejor similitud percibida. Diez componentes tampoco garantizan diez eventos o autores independientes si quedan relaciones desconocidas.
+
+La CLI conserva el top-10 solicitado por defecto. La opción --diversify ofrece el límite por fuente; no se ha optimizado con el test ni con valoraciones humanas. La evaluación humana sigue pendiente.

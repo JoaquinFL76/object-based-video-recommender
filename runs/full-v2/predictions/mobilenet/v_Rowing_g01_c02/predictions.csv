@@ -1,0 +1,25 @@
+frame,class,confidence
+1,seashore,0.118448794
+2,seashore,0.18115598
+3,seashore,0.15881148
+4,seashore,0.11942223
+5,seashore,0.2388973
+6,seashore,0.23799352
+7,seashore,0.21143588
+8,seashore,0.13367862
+9,aircraft carrier,0.056010228
+10,aircraft carrier,0.12019528
+11,aircraft carrier,0.231497
+12,aircraft carrier,0.24523991
+13,chain,0.10971147
+14,aircraft carrier,0.10030826
+15,aircraft carrier,0.17283267
+16,submarine,0.12315855
+17,seashore,0.24524282
+18,seashore,0.27183032
+19,seashore,0.16340683
+20,seashore,0.092742674
+21,seashore,0.045694325
+22,seashore,0.04709477
+23,sturgeon,0.058321357
+24,sturgeon,0.04911511

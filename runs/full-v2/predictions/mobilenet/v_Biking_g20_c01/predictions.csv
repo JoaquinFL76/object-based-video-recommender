@@ -1,0 +1,23 @@
+frame,class,confidence
+1,unicycle,0.5085158
+2,unicycle,0.6176432
+3,unicycle,0.5049554
+4,unicycle,0.40966684
+5,jinrikisha,0.08741093
+6,unicycle,0.09860775
+7,trailer truck,0.14185837
+8,stretcher,0.15602286
+9,stretcher,0.07736416
+10,Kerry blue terrier,0.15892029
+11,suit,0.07998034
+12,sturgeon,0.17148286
+13,bassoon,0.061870474
+14,fireboat,0.31571487
+15,fireboat,0.09158939
+16,submarine,0.15962738
+17,bicycle-built-for-two,0.17496186
+18,horse cart,0.22969192
+19,horse cart,0.4645166
+20,unicycle,0.3341617
+21,bicycle-built-for-two,0.12938131
+22,unicycle,0.294321

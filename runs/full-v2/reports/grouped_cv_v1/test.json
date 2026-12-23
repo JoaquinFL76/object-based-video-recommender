@@ -1,0 +1,66 @@
+{
+  "run_id": "full-v2",
+  "retrospective": true,
+  "final": {
+    "all": {
+      "videos": 86,
+      "accuracy": 0.9534883720930233,
+      "f1_macro": 0.9514544279250162,
+      "log_loss": 0.07580561190843582,
+      "accuracy_ci95": [
+        0.8734888438133874,
+        1.0
+      ],
+      "errors": [
+        "v_HorseRiding_g01_c02",
+        "v_Rowing_g09_c01",
+        "v_Rowing_g09_c05",
+        "v_Rowing_g09_c06"
+      ]
+    },
+    "without_related_sources": {
+      "videos": 72,
+      "accuracy": 0.9444444444444444,
+      "f1_macro": 0.9421101774042949,
+      "log_loss": 0.07765918225049973,
+      "accuracy_ci95": [
+        0.8648185857089967,
+        1.0
+      ],
+      "errors": [
+        "v_HorseRiding_g01_c02",
+        "v_Rowing_g09_c01",
+        "v_Rowing_g09_c05",
+        "v_Rowing_g09_c06"
+      ]
+    }
+  },
+  "historical": {
+    "all": {
+      "videos": 86,
+      "accuracy": 0.9883720930232558,
+      "f1_macro": 0.9892220773576706,
+      "log_loss": 0.4705691337585449,
+      "accuracy_ci95": [
+        0.9651162790697675,
+        1.0
+      ],
+      "errors": [
+        "v_HorseRiding_g01_c02"
+      ]
+    },
+    "without_related_sources": {
+      "videos": 72,
+      "accuracy": 0.9861111111111112,
+      "f1_macro": 0.9860566448801743,
+      "log_loss": 0.45666974782943726,
+      "accuracy_ci95": [
+        0.958904109589041,
+        1.0
+      ],
+      "errors": [
+        "v_HorseRiding_g01_c02"
+      ]
+    }
+  }
+}

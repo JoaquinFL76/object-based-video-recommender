@@ -1,0 +1,23 @@
+frame,class,confidence
+1,speedboat,0.18737014
+2,seashore,0.051642116
+3,hippopotamus,0.10880211
+4,goose,0.12394958
+5,hippopotamus,0.20391208
+6,seashore,0.09318043
+7,seashore,0.17671248
+8,seashore,0.10051056
+9,seashore,0.34200564
+10,seashore,0.12317479
+11,lakeside,0.06767169
+12,canoe,0.08316887
+13,lakeside,0.11147642
+14,lakeside,0.10028185
+15,speedboat,0.17355022
+16,lakeside,0.40929723
+17,lakeside,0.32051975
+18,water buffalo,0.24412876
+19,lakeside,0.27586502
+20,lakeside,0.101227485
+21,lakeside,0.29240042
+22,lakeside,0.21957193

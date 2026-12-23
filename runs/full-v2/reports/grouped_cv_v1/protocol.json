@@ -1,0 +1,40 @@
+{
+  "run_id": "full-v2",
+  "created_at": "2026-12-02T06:58:18.178130+00:00",
+  "rule": "Clasificador: mayor F1 macro medio en los 15 pliegues; a igualdad, orden fijo de métodos y menor C. Recomendador: mayor cobertura media, después mayor P@10 media y orden fijo de métodos.",
+  "C_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_splits": 5,
+  "method_order": [
+    "frequency",
+    "confidence",
+    "probabilities",
+    "confidence_1fps",
+    "mask_confidence",
+    "mask_area"
+  ],
+  "development_videos": 347,
+  "components": 56,
+  "test_used_for_selection": false,
+  "prior_knowledge": "La regla se escribió después de un ensayo exploratorio de la misma validación cruzada con C en 0,1, 1 y 10 y de conocer el test histórico con los modelos anteriores.",
+  "sources": {
+    "runs/full-v2/manifest.csv": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+    "video_recommender/grouped_cv.py": "063e2317b9b8ad710fc712ba7fe902ac85772a098a723ecd46568aa911443883",
+    "runs/full-v2/features/frequency.npz": "68f944475fc24a51b8d63f996ea71a84867cd3a24652861b560a11e72c047089",
+    "runs/full-v2/features/confidence.npz": "03adb5092c15ed6242aefdd44833e03192b7f68007b181c065ab10a947032223",
+    "runs/full-v2/features/probabilities.npz": "46b266f30f0c1364eece7a365c8afcf6b507b6494a42035cb0b1c7c785586d94",
+    "runs/full-v2/features/confidence_1fps.npz": "403c6ef81a70362fa1e820951a3e3e705be7b3119bf3b868500eed78577c2422",
+    "runs/full-v2/features/mask_confidence.npz": "aa299aa9347ca9391318a9aabeebbe628e7366bd820bacdd78913fd878ada1f1",
+    "runs/full-v2/features/mask_area.npz": "e73e5ee0a9fb932a90fed494d9e0b7983eba1878591be34020cd96a1a7aea0b2"
+  }
+}

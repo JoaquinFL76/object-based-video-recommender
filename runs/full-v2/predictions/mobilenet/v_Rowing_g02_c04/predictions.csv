@@ -1,0 +1,34 @@
+frame,class,confidence
+1,speedboat,0.38466382
+2,speedboat,0.6711272
+3,speedboat,0.4237049
+4,speedboat,0.5606157
+5,speedboat,0.40560302
+6,speedboat,0.51090735
+7,speedboat,0.41781354
+8,speedboat,0.4815072
+9,speedboat,0.6114017
+10,speedboat,0.27573797
+11,speedboat,0.44553885
+12,speedboat,0.11573089
+13,speedboat,0.2815152
+14,speedboat,0.21695882
+15,speedboat,0.20397915
+16,speedboat,0.18262896
+17,paddle,0.15318711
+18,parallel bars,0.10044263
+19,seashore,0.114716046
+20,speedboat,0.34522268
+21,amphibian,0.1476086
+22,speedboat,0.17610145
+23,paddle,0.20630741
+24,parallel bars,0.24112412
+25,paddle,0.24533856
+26,speedboat,0.12959842
+27,paddle,0.2791059
+28,paddle,0.11131816
+29,speedboat,0.27555686
+30,paddle,0.273971
+31,flute,0.12532392
+32,seashore,0.16774447
+33,speedboat,0.25642508

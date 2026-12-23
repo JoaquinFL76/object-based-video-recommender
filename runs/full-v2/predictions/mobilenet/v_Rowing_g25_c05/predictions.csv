@@ -1,0 +1,29 @@
+frame,class,confidence
+1,lakeside,0.13750085
+2,lakeside,0.2212881
+3,lakeside,0.13479573
+4,seashore,0.110309005
+5,lakeside,0.15046324
+6,lakeside,0.2074744
+7,breakwater,0.10588667
+8,seashore,0.14578067
+9,aircraft carrier,0.13454339
+10,seashore,0.11204283
+11,aircraft carrier,0.1902425
+12,sandbar,0.11496184
+13,lakeside,0.13401821
+14,aircraft carrier,0.12208363
+15,aircraft carrier,0.17869967
+16,seashore,0.14001808
+17,lakeside,0.1429565
+18,lakeside,0.16061816
+19,sandbar,0.116442665
+20,aircraft carrier,0.16349661
+21,wreck,0.14514223
+22,submarine,0.16667074
+23,wreck,0.123899296
+24,lakeside,0.34830195
+25,aircraft carrier,0.16336845
+26,submarine,0.1626052
+27,lakeside,0.16307938
+28,lakeside,0.14260037

@@ -1,0 +1,7 @@
+Validación frequency: F1=0.9507, P@10=0.9430
+Validación confidence: F1=0.9690, P@10=0.9450
+Validación probabilities: F1=1.0000, P@10=0.9710
+Validación confidence_1fps: F1=0.9599, P@10=0.9310
+Validación mask_confidence: F1=0.9612, P@10=0.9440
+Validación mask_area: F1=0.9524, P@10=0.9280
+Selección fijada con validación: {'run_id': 'full-v2', 'classifier': 'probabilities', 'recommender': 'probabilities', 'criterion': 'Classifier: operational validation macro-F1 (abstentions count as errors). Recommender: validation coverage, then P@10. Fixed method order breaks ties.', 'selected_before_v2_test_evaluation': True, 'historical_test_already_inspected': True, 'manifest_sha256': '60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1'}

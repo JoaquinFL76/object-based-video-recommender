@@ -1,0 +1,12 @@
+frame,class,confidence
+1,oxcart,0.10563344
+2,oxcart,0.24830462
+3,hog,0.19231376
+4,oxcart,0.29959106
+5,oxcart,0.27049926
+6,oxcart,0.12790604
+7,hog,0.16821861
+8,oxcart,0.16862091
+9,worm fence,0.23228015
+10,oxcart,0.0905516
+11,hog,0.10663447

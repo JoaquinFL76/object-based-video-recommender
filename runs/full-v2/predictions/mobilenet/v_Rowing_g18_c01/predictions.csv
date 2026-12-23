@@ -1,0 +1,21 @@
+frame,class,confidence
+1,tricycle,0.26677823
+2,bow,0.26921996
+3,horizontal bar,0.17965084
+4,bow,0.12248906
+5,canoe,0.19602287
+6,canoe,0.35790405
+7,trimaran,0.25135884
+8,canoe,0.24790183
+9,letter opener,0.08498689
+10,canoe,0.1676746
+11,gondola,0.08950241
+12,canoe,0.14280102
+13,gondola,0.07540105
+14,ant,0.076936275
+15,canoe,0.21403383
+16,gondola,0.35160246
+17,gondola,0.24720989
+18,gondola,0.24536611
+19,red-breasted merganser,0.05805107
+20,red-breasted merganser,0.3577617

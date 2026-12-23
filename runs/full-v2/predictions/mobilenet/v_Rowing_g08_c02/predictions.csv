@@ -1,0 +1,15 @@
+frame,class,confidence
+1,paddle,0.37101215
+2,paddle,0.42869997
+3,paddle,0.23693913
+4,paddle,0.47824627
+5,paddle,0.25451553
+6,speedboat,0.24783842
+7,paddle,0.18682729
+8,paddle,0.25166214
+9,speedboat,0.25924838
+10,paddle,0.17881483
+11,speedboat,0.18441887
+12,canoe,0.33770362
+13,canoe,0.3201526
+14,canoe,0.13220249

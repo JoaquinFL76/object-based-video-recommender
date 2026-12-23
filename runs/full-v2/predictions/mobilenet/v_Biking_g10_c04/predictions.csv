@@ -1,0 +1,17 @@
+frame,class,confidence
+1,unicycle,0.07343969
+2,bicycle-built-for-two,0.6732363
+3,bicycle-built-for-two,0.45938373
+4,bicycle-built-for-two,0.09649292
+5,bicycle-built-for-two,0.29191446
+6,Dandie Dinmont,0.21785869
+7,Irish wolfhound,0.037763614
+8,German shepherd,0.060869902
+9,racket,0.44298437
+10,racket,0.048929773
+11,unicycle,0.1381113
+12,bicycle-built-for-two,0.44837737
+13,bicycle-built-for-two,0.36708188
+14,bicycle-built-for-two,0.51613915
+15,bicycle-built-for-two,0.47134468
+16,bicycle-built-for-two,0.64088684

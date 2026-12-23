@@ -1,0 +1,12 @@
+frame,class,confidence
+1,maze,0.38326287
+2,tank,0.0850737
+3,maze,0.27014485
+4,maze,0.20735902
+5,maze,0.085744396
+6,bicycle-built-for-two,0.062456205
+7,worm fence,0.079786055
+8,airship,0.078614466
+9,airship,0.11573468
+10,airship,0.21226722
+11,airship,0.16916138

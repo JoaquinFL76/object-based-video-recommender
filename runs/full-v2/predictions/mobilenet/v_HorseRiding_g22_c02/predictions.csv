@@ -1,0 +1,17 @@
+frame,class,confidence
+1,torch,0.042618137
+2,park bench,0.099641204
+3,prison,0.08099152
+4,jinrikisha,0.10618034
+5,oxcart,0.19560537
+6,jinrikisha,0.09616943
+7,Cardigan,0.05056518
+8,lumbermill,0.06322852
+9,oxcart,0.06225982
+10,cinema,0.22615117
+11,home theater,0.0953024
+12,cinema,0.092029005
+13,turnstile,0.06461583
+14,barbershop,0.084757894
+15,half track,0.14865372
+16,football helmet,0.13872862

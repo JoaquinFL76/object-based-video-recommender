@@ -1,0 +1,118 @@
+{
+  "run_id": "full-v2",
+  "retrospective": false,
+  "videos": 69,
+  "accuracy": 0.7971014492753623,
+  "accuracy_ci95_by_author": [
+    0.7041872858774266,
+    0.8840579710144928
+  ],
+  "f1_macro": 0.7976081212626895,
+  "per_category": {
+    "Biking": 0.6666666666666666,
+    "HorseRiding": 0.8,
+    "Rowing": 1.0
+  },
+  "confusion_matrix": [
+    [
+      20,
+      4,
+      6
+    ],
+    [
+      1,
+      16,
+      3
+    ],
+    [
+      0,
+      0,
+      19
+    ]
+  ],
+  "labels": [
+    "Biking",
+    "HorseRiding",
+    "Rowing"
+  ],
+  "p10": 0.7710144927536231,
+  "p10_ci95_by_author": [
+    0.6957127329192546,
+    0.8446153846153845
+  ],
+  "random_p10": 0.32945074806707497,
+  "majority_accuracy": 0.43478260869565216,
+  "domain_warnings": 5,
+  "errors": [
+    [
+      "File:Bmx Life 01.ogv",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:Downhill bike park Kranjska Gora.webm",
+      "Biking",
+      "HorseRiding"
+    ],
+    [
+      "File:Državno prvenstvo v spustu 2012 - TrbowleTV.webm",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:Gravel bike race in southeast Oregon (28438800417).webm",
+      "Biking",
+      "HorseRiding"
+    ],
+    [
+      "File:Gravel bike race in southeast Oregon (42340124455).webm",
+      "Biking",
+      "HorseRiding"
+    ],
+    [
+      "File:Long manuals on a mountainbike.webm",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:MTB Madeira -2-1 2017 Climb- Canical - Pico do Arieiro.webm",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:Megavalanche 2014 Front row action.webm",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:Rogla Bikepark - Slovenia - Trail 8. Uncut POV, no music.webm",
+      "Biking",
+      "HorseRiding"
+    ],
+    [
+      "File:Slovenia MTB - Rašica.webm",
+      "Biking",
+      "Rowing"
+    ],
+    [
+      "File:20110812 Nomad Horse Racing Zhanzong Tibet.ogv",
+      "HorseRiding",
+      "Biking"
+    ],
+    [
+      "File:Billy Twomey, Bordeaux World Cup Jumping 2014.webm",
+      "HorseRiding",
+      "Rowing"
+    ],
+    [
+      "File:Concours hippique te Dordrecht - Spiegel der beweging nr. 6, item 7 50149.webm",
+      "HorseRiding",
+      "Rowing"
+    ],
+    [
+      "File:Desert Horse - Leitz Thalia.webm",
+      "HorseRiding",
+      "Rowing"
+    ]
+  ]
+}

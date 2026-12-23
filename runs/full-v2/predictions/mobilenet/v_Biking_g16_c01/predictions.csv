@@ -1,0 +1,17 @@
+frame,class,confidence
+1,unicycle,0.050858203
+2,bicycle-built-for-two,0.3714002
+3,volleyball,0.055057216
+4,bicycle-built-for-two,0.065576136
+5,tennis ball,0.1397833
+6,dogsled,0.106466144
+7,racket,0.08607445
+8,tennis ball,0.043642566
+9,mountain bike,0.08598619
+10,bicycle-built-for-two,0.36134943
+11,bicycle-built-for-two,0.3356715
+12,bicycle-built-for-two,0.34655
+13,bicycle-built-for-two,0.44364333
+14,bicycle-built-for-two,0.410065
+15,bicycle-built-for-two,0.48235872
+16,mountain bike,0.3159016

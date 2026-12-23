@@ -1,0 +1,296 @@
+# Recomendador de vídeos por objetos
+
+Proyecto fin de máster de Deep Learning. Ejecución {{ c.config.run_id }}, creada el {{ c.config.created_at[:10] }}. Autor: Joaquín Fernández Lobato.
+
+## Resumen del experimento
+
+Se ha construido y ejecutado un recomendador basado en contenido para ciclismo, equitación y remo. Se procesaron {{ facts.clips }} clips únicos de UCF101 y {{ number(facts.mobile_frames,0) }} fotogramas de MobileNet. El bonus Mask R-CNN analizó {{ number(facts.mask_frames,0) }} fotogramas y produjo {{ number(facts.mask_instances,0) }} instancias detectadas.
+
+{% if final %}El modelo final usa {{ final.label }} con C = {{ number(final.selection.C,0) }}. Se eligió por validación cruzada agrupada en los {{ final.videos }} vídeos de desarrollo y se ajustó con todos ellos. En el test histórico alcanza {{ percent(final.test.final.all.accuracy) }} de exactitud, por debajo del {{ percent(final.test.historical.all.accuracy) }} del modelo histórico elegido con una sola validación. Se mantiene el primero porque la regla de selección no mira el test. {% else %}El clasificador elegido por validación es {{ labels[selection.classifier] }}, con F1 macro de {{ percent(classifier.test.f1_macro) }} en el test histórico. {% endif %}El recomendador es {{ labels[selection.recommender] }}, con Precision@10 por categoría de {{ percent(retrieval.precision_at_10) }}.
+
+{{ limits_note }}
+
+La auditoría de datos encontró clips casi idénticos en particiones distintas. ANEXO_ROBUSTEZ.md documenta el hallazgo, cuatro sensibilidades y una partición alternativa que mantiene juntos los eventos relacionados.
+
+## Respuesta al enunciado
+
+Esta tabla localiza las salidas solicitadas. El desarrollo explica cómo se obtienen; los bonus y las auditorías amplían la solución en sus apartados correspondientes.
+
+{{ tables.response }}
+
+## Problema de negocio y alcance
+
+Una plataforma de actividades al aire libre necesita proponer diez vídeos relacionados con el que consulta una persona, sin usar títulos ni historial. La hipótesis es que los objetos visuales persistentes proporcionan una señal de similitud. La primera versión utiliza las clases de una CNN de imágenes; el bonus incorpora varios objetos, confianza y superficie segmentada por fotograma.
+
+Las tres categorías se escogieron por sus objetos principales distinguibles y por disponer de más de cien clips descargables en una fuente común. El alcance es un catálogo pequeño y cerrado: no se demuestra todavía utilidad en una plataforma real, diversidad de intereses ni satisfacción de usuarios. La etiqueta de categoría se usa para entrenar y evaluar, nunca como entrada del cálculo de similitud.
+
+![Flujo del sistema y separación experimental](assets/figures/pipeline.png)
+
+## Datos y control de calidad
+
+Los clips proceden de UCF101, de las clases Biking (ciclismo), HorseRiding (equitación) y Rowing (remo). Se conserva un manifiesto con URL, SHA256, duración, grupo original, grupo efectivo y partición. De {{ facts.candidates }} candidatos del inventario se excluyeron {{ facts.duplicates }} copias exactas. Los grupos conectados por esas copias se unieron antes de dividir los datos. Un fotograma o un recorte no cuenta como un vídeo nuevo.
+
+{{ tables.data }}
+
+La división se realiza por grupos dentro de cada categoría, con semilla 42. Aproximadamente 60/20/20 de los grupos se asignan a entrenamiento, validación y test; los recuentos de clips no tienen por qué seguir exactamente esa proporción. El test contiene {{ facts.test_groups }} grupos y {{ facts.test_clips }} clips, por lo que no se tratan todos los clips como observaciones independientes al calcular intervalos.
+
+Las listas oficiales se utilizan para enumerar los archivos. La partición por grupos es propia de este subconjunto de tres categorías; sus métricas no se comparan directamente con las del benchmark completo de 101 acciones.
+
+![Distribución y duración de los vídeos](assets/figures/dataset.png)
+
+## Modelos y preprocesamiento
+
+La elección se apoya en dos trabajos de referencia: MobileNetV3 (Howard y colaboradores, 2019), que busca eficiencia en CPU mediante diseño y búsqueda de arquitectura, y Mask R-CNN (He y colaboradores, 2017), que añade una rama de máscaras por instancia a la detección de objetos. Se ha realizado una comparación acotada de representaciones interpretables, no una revisión exhaustiva del estado del arte actual. Los embeddings visuales y los modelos temporales son alternativas, pero sus dimensiones no describen directamente clases de objetos como solicita esta práctica.
+
+Como alternativas publicadas, CLIP (Radford y colaboradores, 2021) aprende representaciones visuales con supervisión de lenguaje natural y permite formular etiquetas con texto; VideoMAE (Tong y colaboradores, 2022) aprende representaciones temporales mediante reconstrucción enmascarada. Serían líneas de comparación para similitud abierta y movimiento, respectivamente. No se han ejecutado aquí: sus embeddings no tienen directamente una dimensión por clase de objeto y añadirían otro objetivo y coste. Se conserva una solución de objetos explícitos que responde al enunciado, sin atribuirle superioridad sobre esos trabajos. Fuentes primarias: https://arxiv.org/abs/2103.00020 y https://arxiv.org/abs/2203.12602.
+
+MobileNetV3-Large, con pesos ImageNet-1K V2, ofrece una CNN ligera con mil clases y coste compatible con CPU. Se extraen 2 fps, se conservan proporciones mediante bandas y se guardan imágenes 224 x 224. Se aplica el transform oficial de los pesos, incluido su recorte central y normalización. El resultado obligatorio es un DataFrame con frame, class y confidence, ordenado por el número real del archivo. Su contrato verifica esquema exacto, tipos numéricos, ausencia de nulos, etiquetas válidas, confianza finita entre cero y uno y secuencia consecutiva de fotogramas; la misma función se aplica a los CSV guardados y a la demostración real. El modelo clasifica el fotograma completo y no enumera todos los objetos presentes.
+
+Mask R-CNN con backbone ResNet-50-FPN y pesos COCO V1 realiza segmentación de instancias. Analiza 1 fps a 320 x 240, con lado mínimo interno 240 y máximo 320, umbral de confianza 0,5 y umbral de máscara 0,5. Se limitan propuestas y detecciones para que el experimento sea viable en CPU. Es una modificación explícita del tamaño de inferencia habitual, que puede afectar especialmente a objetos pequeños. En los seis métodos históricos se mantienen congeladas ambas redes. La extensión de transfer learning entrena únicamente una cabeza nueva, como se detalla en su sección.
+
+Los JPG guardados conservan la escena completa y la proporción de los objetos gracias al relleno con bandas negras. La entrada de la CNN no es exactamente ese JPG: el transform oficial lo redimensiona a 232 píxeles y recorta el centro a 224, de modo que se pierde alrededor del 1,7 % en cada borde. Recortar directamente el vídeo original perdería mucho más en escenas anchas, como las de remo. El efecto del relleno sobre las métricas no se ha medido.
+
+La segmentación devuelve una fila por instancia, con fotograma, clase, confianza, área fraccional, porcentaje de área y caja. La superficie se calcula con píxeles de la máscara binaria, no con la caja. También se conserva un índice de todos los fotogramas, incluidos los que no contienen detecciones.
+
+## Representaciones y ablación
+
+Se comparan seis representaciones, fijadas antes de evaluar esta versión. Las dimensiones de los vectores representan clases de objetos. Cada vídeo produce un vector de longitud fija, independientemente de su duración.
+
+- Frecuencia: número de fotogramas cuya clase top-1 es j, dividido entre N.
+- Confianza: suma de la confianza top-1 asignada a j, dividida entre N.
+- Probabilidades: promedio del vector completo de mil probabilidades por fotograma; conserva información que descarta top-1. No equivale a detectar múltiples objetos.
+- Confianza a 1 fps: submuestreo de los fotogramas de MobileNet, como control aproximado del cambio de frecuencia del bonus. Los instantes de muestreo no son necesariamente idénticos a los que selecciona FFmpeg directamente a 1 fps.
+- Máscaras sin área: suma de confianzas de instancias de cada clase, dividida entre todos los fotogramas. Es una tasa, puede superar uno y no es una probabilidad.
+- Máscaras con área: en cada píxel se toma el máximo de confianza de las máscaras de una clase que lo cubren, y se promedia sobre imagen y tiempo. Evita contar dos veces el solapamiento de instancias de la misma clase y queda entre cero y uno.
+
+Las representaciones se normalizan con L2 para la regresión logística y se comparan con similitud coseno para recuperar vecinos. Normalizar por N facilita interpretar la importancia como promedio temporal; la dirección del vector es la que gobierna la similitud coseno. La comparación entre redes también cambia ontología y resolución, de modo que no aísla exclusivamente el efecto de la arquitectura.
+
+Los perfiles de objetos por categoría se conservan en ANEXO_ROBUSTEZ.md y en el cuaderno.
+
+## Diseño experimental y selección
+
+### Comparación histórica con una validación
+
+Cada representación entrena una regresión logística con C en 0,1, 1 y 10, usando exclusivamente entrenamiento. C se selecciona por F1 macro en validación; los empates favorecen menor C. Se elige el clasificador histórico por F1 macro de validación. El recomendador se elige primero por cobertura y después por Precision@10 de validación contra el catálogo de entrenamiento. El orden de métodos prefijado resuelve empates. Se guarda la selección antes de calcular los resultados v2 de test.
+
+El test histórico se evalúa contra entrenamiento más validación. Se excluyen la consulta y su grupo; los vectores nulos no participan en el catálogo. Una consulta sin características no se oculta: cuenta como cero en Precision@10 y reduce la cobertura. Para esa consulta la API explica que faltan objetos, en lugar de inventar recomendaciones.
+
+En clasificación, un vector sin objetos provoca una abstención explícita que cuenta como error en exactitud y F1. No se acepta como acierto una predicción basada únicamente en la clase previa del clasificador. Los JSON de métricas conservan la cobertura y las abstenciones por clase.
+
+{{ tables.methods }}
+
+![Comparación de métodos y generalización](assets/figures/comparison.png)
+
+{% if final %}
+### Selección final por validación cruzada agrupada
+
+**Por qué.** Con una sola validación, Probabilidades obtiene 100,00 % de F1 con C igual a 0,1, 1 y 10. Esos 100 vídeos no distinguen entre los valores y C = 0,1 salía de una regla de desempate.
+
+**Cómo.** Se usan los {{ final.videos }} vídeos de desarrollo, con 5 pliegues y 3 repeticiones. Las {{ final.components }} fuentes o eventos relacionados no se reparten entre pliegues. C va de 0,1 a 1.000. Gana el mayor F1 medio; el recomendador se elige por cobertura y P@10 media. La regla está en el código y no recibe datos de test. Se escribió después de un ensayo con C hasta 10, cuyo mejor valor quedaba en el borde, y de conocer el test con los modelos anteriores.
+
+{{ final.tables.cv }}
+
+**Qué se elige.** {{ final.label }} para clasificar y {{ final.recommender_label }} para recomendar. Con esa representación, F1 pasa de {{ percent(final.f1_low_C) }} con C = 0,1 a {{ percent(final.f1_cv) }} con C = {{ number(final.selection.C,0) }}. La diferencia es menor que la dispersión entre pliegues. El cambio claro está en la pérdida logarítmica, que mide lo ajustadas que son las probabilidades.
+
+{{ final.tables.grid }}
+
+{% if quality %}{{ quality.c_reading }}{% endif %}
+
+**Qué ocurre en el test histórico.** Se puntuó una vez, con el modelo ya guardado. La segunda fila de cada modelo retira los clips cuya fuente está relacionada con desarrollo.
+
+{{ final.tables.comparison }}
+
+El modelo final comete más errores, aunque obtiene menor pérdida logarítmica. Esto no demuestra por sí solo calibración ni justifica cambiar el criterio de selección. No se cambia C por este resultado: sería elegir con el test. El F1 usado para seleccionar puede ser optimista como estimación de rendimiento, porque el mismo cálculo elige y puntúa. La comprobación anidada siguiente separa ambas funciones.
+{% endif %}
+
+{% if event %}Una comprobación adicional repite la comparación histórica con los eventos relacionados en una sola partición: {{ event.classifier_label }} alcanza {{ percent(event.summary.classification.accuracy) }} de exactitud y {{ event.recommender_label }} {{ percent(event.summary.retrieval.precision_at_10) }} de P@10 en {{ event.summary.partition_videos.test }} vídeos. El detalle está en ANEXO_ROBUSTEZ.md.{% endif %}
+
+{% if quality %}{% include "quality_summary.md.j2" %}{% endif %}
+
+## Clasificación y generalización
+
+{{ tables.partitions }}
+
+La tabla corresponde a la comparación histórica. La referencia que siempre predice la clase mayoritaria de entrenamiento alcanza {{ percent(c.baseline.test.accuracy) }} de exactitud y el modelo histórico {{ percent(classifier.test.accuracy) }}. Su diferencia entre entrenamiento y test es de {{ number((classifier.train.accuracy-classifier.test.accuracy)*100) }} puntos porcentuales.
+
+El intervalo exploratorio al 95 % de la exactitud, remuestreando grupos dentro de cada clase, es [{{ percent(classifier.test.accuracy_ci95_group_bootstrap[0]) }}, {{ percent(classifier.test.accuracy_ci95_group_bootstrap[1]) }}] para el histórico{% if final %} y [{{ percent(final.test.final.all.accuracy_ci95[0]) }}, {{ percent(final.test.final.all.accuracy_ci95[1]) }}] para el final. Se solapan{% endif %}. Son 1.000 réplicas y sólo 15 grupos.
+
+![Matriz de confusión del modelo final en el test histórico](assets/figures/confusion.png)
+
+{% if external %}
+### Test externo con vídeos nuevos
+
+Para medir la generalización sin reutilizar datos ya vistos se descargaron {{ external.videos }} vídeos de Wikimedia Commons con licencia libre: {{ external_protocol.per_category.Biking }} de ciclismo, {{ external_protocol.per_category.HorseRiding }} de equitación y {{ external_protocol.per_category.Rowing }} de remo, de 17 a 26 autores por clase. Las reglas de selección, el segmento (10 s desde el segundo 2) y las etiquetas se fijaron en un acta antes de predecir. El modelo final se aplicó una sola vez, sin cambiar nada después.
+
+| Medida | Test externo | Referencia |
+| --- | --- | --- |
+| Exactitud | {{ percent(external.accuracy) }} [{{ percent(external.accuracy_ci95_by_author[0]) }}; {{ percent(external.accuracy_ci95_by_author[1]) }}] | Constante elegida en desarrollo ({{ external_reference.development_label }}): {{ percent(external_reference.development_accuracy) }} |
+| F1 macro | {{ percent(external.f1_macro) }} | |
+| P@10 por categoría (catálogo de 433) | {{ percent(external.p10) }} [{{ percent(external.p10_ci95_by_author[0]) }}; {{ percent(external.p10_ci95_by_author[1]) }}] | Azar: {{ percent(external.random_p10) }} |
+| Por clase | Ciclismo {{ percent(external.per_category.Biking) }} · Equitación {{ percent(external.per_category.HorseRiding) }} · Remo {{ percent(external.per_category.Rowing) }} | |
+| Avisos de fuera de dominio | {{ external.domain_warnings }} de {{ external.videos }} | 0 de 86 en el test histórico |
+
+El {{ percent(external_reference.test_majority_share) }} del registro es la proporción de la clase más frecuente del test; describe su composición y no es la referencia elegida en desarrollo.
+
+Los intervalos remuestrean autores. La exactitud baja del 95,35 % del test histórico al {{ percent(external.accuracy) }}: es la estimación más baja y la única no retrospectiva. Un protocolo futuro debería elegir, antes de predecir, un tramo donde se vea la actividad. El test se aparta de la propuesta inicial: etiquetó el autor, no un revisor independiente; la actividad no siempre se ve en el segmento; no se registró el evento ni se buscaron casi duplicados. Las fechas del acta son un registro propio. Detalle: reports/external_test_v1_desviaciones.json.
+{% endif %}
+
+## Recomendaciones y significado de las métricas
+
+Precision@10 automática mide cuántos de los diez vecinos comparten categoría. El recomendador seleccionado obtiene {{ percent(retrieval.precision_at_10) }}, frente a {{ percent(retrieval.random_expected_precision) }} esperado con selección uniforme en el catálogo válido. La mejora es de {{ number((retrieval.precision_at_10-retrieval.random_expected_precision)*100) }} puntos porcentuales. La cobertura es {{ percent(retrieval.coverage) }} y se recuperan, de media, {{ number(retrieval.mean_distinct_groups) }} grupos distintos entre diez resultados.
+
+El intervalo exploratorio por grupos para Precision@10 es [{{ percent(retrieval.precision_at_10_ci95_group_bootstrap[0]) }}, {{ percent(retrieval.precision_at_10_ci95_group_bootstrap[1]) }}]. Compartir categoría no garantiza similitud fina: diez vídeos cualesquiera de ciclismo podrían puntuar perfectamente para una consulta de ciclismo.
+
+![Distribución de calidad de recuperación](assets/figures/retrieval.png)
+
+![Consulta con mayor P@10 y sus diez vecinos](assets/figures/top10_mayor.png)
+
+![Consulta con menor P@10 y sus diez vecinos](assets/figures/top10_menor.png)
+
+Los dos ejemplos se eligen automáticamente por máximo y mínimo P@10 del recomendador seleccionado; los empates se resuelven por identificador. Son extremos ilustrativos del test histórico, no una muestra representativa ni una nueva selección de modelo. Las imágenes permiten distinguir acierto de categoría y similitud fina.
+
+{% if transfer %}
+## Bonus de transfer learning: cabeza de objetos
+
+Se ha entrenado una nueva cabeza lineal de cuatro clases: persona, bicicleta, embarcación y caballo. El conjunto de datos es una selección propia de {{ crop.crops }} recortes de COCO 2017 con etiquetas humanas y cajas oficiales; no son fotografías propias ni etiquetas inferidas a partir de la actividad del vídeo. Hay {{ crop.per_class }} fuentes distintas por objeto: {{ crop.train_per_class }}/{{ crop.validation_per_class }}/{{ crop.test_per_class }} para entrenamiento, validación y test. Una fuente no aparece en dos clases ni particiones; también se comprueba la ausencia de SHA256 compartidos entre particiones. Se conserva ID de imagen, anotación, caja, URL, licencia individual y hash. Los originales no se redistribuyen. El tamaño previsto se redujo de 80 a 64 imágenes por clase por disponibilidad de embarcaciones antes del entrenamiento; ambos protocolos se conservan.
+
+MobileNetV3-Large ImageNet V2 conserva el extractor convolucional (features) y el promedio espacial (average pooling, 960 dimensiones), en modo de evaluación (eval) y con requires_grad=False, es decir, sin calcular gradientes. Se sustituye su clasificador por Linear(960,4). Las características se calculan una vez; sólo se optimizan los {{ number(transfer.trainable_parameters,0) }} parámetros de la cabeza con Adam (lr=0,003, weight_decay=0,0001), 60 épocas, semilla 42 y lote completo. El checkpoint se elige por menor entropía cruzada de validación; no por test. Se archiva la curva completa. Este protocolo se guardó antes de entrenar, pero no es un prerregistro externo.
+
+El SHA256 de todos los parámetros y buffers del extractor coincide antes y después del entrenamiento; la cabeza sí cambió. Se cargó el checkpoint de nuevo y sus probabilidades coincidieron con las del modelo en memoria. El código y los pesos se verifican por hash al cargar.
+
+### Arquitectura y decisiones de entrenamiento
+
+{{ tables.architecture }}
+
+![Arquitectura de la CNN principal y la cabeza transferida](assets/figures/architecture_details.png)
+
+{{ training_reading }}
+
+Los conceptos de congelación, seguimiento y checkpoint del módulo se implementan aquí en PyTorch. La arquitectura y los pesos permiten reconstruir la inferencia; no se guarda el estado de Adam para reanudar exactamente el entrenamiento.
+
+{{ tables.transfer }}
+
+La brecha de exactitud entre entrenamiento y test es de {{ number((transfer.metrics.train.accuracy-transfer.metrics.test.accuracy)*100) }} puntos porcentuales. {% if confirmation %}Un test de {{ transfer.metrics.test.n }} recortes es pequeño, así que se añadió una confirmación con {{ confirmation.crops }} recortes nuevos de COCO train2017, 50 por objeto, sin fuentes en común con los anteriores. La selección se fijó antes de descargar, con la misma regla de recorte, y la cabeza no se reentrenó.
+
+| Test de la cabeza | Recortes | Exactitud | IC de Wilson al 95 % | F1 macro |
+| --- | --- | --- | --- | --- |
+| Original | {{ confirmation.historical_test.crops }} | {{ percent(confirmation.historical_test.accuracy) }} | [{{ percent(confirmation.historical_test.accuracy_wilson95[0]) }}; {{ percent(confirmation.historical_test.accuracy_wilson95[1]) }}] | {{ percent(transfer.metrics.test.f1_macro) }} |
+| Confirmación | {{ confirmation.crops }} | {{ percent(confirmation.accuracy) }} | [{{ percent(confirmation.accuracy_wilson95[0]) }}; {{ percent(confirmation.accuracy_wilson95[1]) }}] | {{ percent(confirmation.f1_macro) }} |
+
+La exactitud es próxima a la original y el intervalo se estrecha. Por objeto: persona {{ percent(confirmation.per_class.person) }}, bicicleta {{ percent(confirmation.per_class.bicycle) }}, caballo {{ percent(confirmation.per_class.horse) }} y barco {{ percent(confirmation.per_class.boat) }}. Los fallos de barco son sobre todo embarcaciones con tripulantes clasificadas como persona. Mask R-CNN se entrenó con COCO train2017, pero ni MobileNet ni esta cabeza. Reproducción: python scripts/reproducir_estudio.py cabeza.{% else %}El tamaño de {{ transfer.metrics.test.n }} recortes de prueba aconseja prudencia.{% endif %}
+
+![Curvas de entrenamiento y selección de la nueva cabeza](assets/figures/transfer_learning.png)
+
+![Confusión de objetos en los recortes de prueba](assets/figures/transfer_confusion.png)
+
+Para comprobar utilidad en la práctica, se procesaron además todos los fotogramas MobileNet de los {{ facts.clips }} vídeos con la cabeza guardada. Cada vídeo se representa por el promedio de sus cuatro probabilidades. Una regresión logística adicional usa las mismas particiones y rejilla C; el recomendador usa coseno y excluye grupos. Es una extensión posterior separada: conserva el ganador de los seis métodos históricos y no lo sustituye mirando el test.
+
+{{ tables.transfer_video }}
+
+El pequeño conjunto centrado en objetos facilita clasificar recortes, pero los fotogramas de vídeo incluyen contexto y varios objetos. Cuatro salidas compiten con softmax y no equivalen a detección multietiqueta. Cambian vocabulario y datos de entrenamiento, por lo que no se aísla el efecto de entrenar la cabeza. El test de recortes es pequeño y no garantiza independencia respecto de los datos de preentrenamiento. No se afirma que este bonus supere al modelo base.
+
+El clasificador de vídeo con cabeza transferida comete {{ crop.video_errors }} errores entre {{ facts.test_clips }} clips de test. Se conservan todas las predicciones y la matriz de confusión en transfer/video_test_predictions.csv y video_errors.json. Los primeros casos por orden de manifiesto, sin selección subjetiva, son:
+
+{{ tables.transfer_errors }}
+
+Fuentes: tutorial oficial de transfer learning de PyTorch, https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html; dataset y condiciones COCO, https://cocodataset.org/#download y https://cocodataset.org/#termsofuse. Las licencias de las imágenes se conservan individualmente en transfer/dataset.json.
+
+{% else %}
+## Bonus de transfer learning: cabeza de objetos
+
+Este bonus no se ha ejecutado en esta ejecución.
+{% endif %}
+
+{% if study %}
+La curva de 60 épocas aún descendía, así que se amplió a {{ budget.last_epoch }} con tres penalizaciones de pesos, sólo con entrenamiento y validación. La pérdida de validación baja de {{ number(budget.original_loss,3) }} a {{ number(study.best_validation_candidate.validation_loss,3) }}, el F1 del elegido es {{ percent(study.best_validation_candidate.validation_f1) }} y la mejor época sigue siendo la última. Se conserva la cabeza de 60 épocas. Detalle en ANEXO_ROBUSTEZ.md.
+{% endif %}
+
+## Bonus de segmentación y coste
+
+El bonus está implementado y ejecutado sobre todos los vídeos de la ejecución. Se guardan CSV por instancia y fotograma, índices de fotogramas sin objetos, vectores de confianza y de área, y máscaras de ejemplos para auditar el cálculo. Las pruebas comprueban que los solapamientos no duplican área y que los fotogramas vacíos entran en el denominador.
+
+El área es una estimación de la máscara predicha, no una anotación verdadera del objeto. La inspección inicial mostró una bicicleta segmentada parcialmente y detecciones solapadas de esa bicicleta. La unión por clase evita sumar área duplicada, pero no elimina las detecciones falsas ni completa objetos omitidos. Sin anotaciones de máscaras de referencia no se informa IoU ni mAP del dataset propio.
+
+MobileNet sumó {{ number(facts.mobile_minutes) }} minutos y Mask R-CNN {{ number(facts.mask_minutes) }} para todo el catálogo. Son sumas medidas en un equipo, dependientes de caché, CPU y disco.
+
+El ejemplo de remo con detecciones se elige por número de instancias entre los vídeos de test ilustrados. Contiene personas y falsos positivos de aves: más instancias no significa mejor segmentación. Se muestra también el caso sin detecciones.
+
+![Máscaras: ciclismo](assets/figures/mask_example_0.png)
+
+![Máscaras: equitación](assets/figures/mask_example_1.png)
+
+![Máscaras: remo, caso seleccionado con detecciones](assets/figures/mask_example_2.png)
+
+![Máscaras: remo, imagen sin detecciones](assets/figures/mask_example_3.png)
+
+## Errores y límites
+
+{% if final %}El modelo final se equivoca en {{ final.frames.errors | length }} de {{ facts.test_clips }} vídeos de test. {{ final.error_groups.values() | max }} proceden de una misma fuente, {{ (final.error_groups | dictsort(by='value', reverse=True))[0][0] }}: con 15 grupos de test, una sola grabación mueve varios puntos de exactitud.{% else %}El clasificador se equivoca en {{ facts.errors }} de {{ facts.test_clips }} vídeos de test.{% endif %} Las imágenes ayudan a formular hipótesis, sin demostrar dónde atiende la red.
+
+{{ final.tables.errors if final else tables.errors }}
+
+![Errores del modelo final en el test histórico](assets/figures/errors.png)
+
+El contexto, los bordes de las grabaciones y la resolución pueden influir en los fallos. El modelo tiene tres categorías cerradas y asigna una de ellas a cualquier vídeo.
+
+{% if final and final.domain %}
+### Vídeos ajenos a las tres categorías
+
+La CLI avisa cuando el coseno con el vecino de entrenamiento más próximo queda por debajo del mínimo observado en validación ({{ number(final.domain.threshold,3) }}). Con el umbral ya fijado se descargaron {{ final.domain.negatives }} clips de otras tres clases de UCF101, elegidas antes de ver resultados.
+
+{{ final.tables.domain }}
+
+El aviso aparece en {{ final.domain.warned }} de {{ final.domain.negatives }} clips ajenos y en {{ final.domain.test_false_alarms }} de {{ final.domain.test_videos }} vídeos del test histórico. Detecta escenas sin relación con el catálogo, pero no kayak: comparte agua y embarcación con el remo y el modelo lo clasifica como remo con probabilidades altas. Es un límite del enfoque por objetos. No se ajusta el umbral con estos clips, que son pocos y de la misma base de datos.
+{% endif %}
+
+{% if activation_reading %}
+### Activaciones y diagnóstico de casos conocidos
+
+Se inspeccionaron tres fotogramas conocidos. Los mapas iniciales y finales ilustran respuestas de la CNN, no una explicación causal ni Grad-CAM. Las entradas, figuras y la lectura de bandas negras y contexto se conservan en ANEXO_ROBUSTEZ.md y en el cuaderno.
+{% endif %}
+
+## Reproducibilidad y comprobación de entrega
+
+La ejecución {{ c.config.run_id }} conserva manifiesto, configuración de visión, hash del extractor, características, selección previa al test, modelos y métricas. Cada modelo verifica el hash de sus características, las etiquetas, dimensiones y manifiesto. Piloto y completo usan carpetas independientes. Hay caché por vídeo con marcadores de finalización para reanudar una interrupción sin mezclar resultados.
+
+El entorno verificado usa Python 3.12 y versiones fijadas en requirements-lock.txt. setup.ps1 instala ese lock y no lo sobrescribe al actualizar dependencias. La CLI expone classify y recommend para identificadores o archivos. Los modelos cargados deben proceder de esta entrega, pues joblib no es un formato seguro para archivos de origen desconocido.
+
+El ZIP incluye código, cuaderno ejecutado, informes, modelos pequeños y evidencias; excluye entorno virtual, vídeos originales y pesos descargables.
+
+**Reproducción portable.** {{ portable_note }}
+
+## Despliegue propuesto y evaluación futura
+
+El servicio guardaría el vector de cada vídeo al incorporarlo. Una consulta ya indexada sólo busca cosenos; un archivo nuevo añade extracción e inferencia. Con 433 vídeos la búsqueda exacta basta. No se ha desplegado una API.
+
+{% if timing %}{{ tables.timing }}{% endif %}
+
+Son medidas locales, con la carga inicial de las redes incluida; no equivalen a la latencia de un servicio.
+
+La propuesta inicial de evaluación externa se conserva en reports/external_evaluation_protocol.json. El test ejecutado se rige por su propia acta, reports/external_test_v1/protocol.json, y se aparta de la propuesta en los puntos indicados en «Test externo con vídeos nuevos».
+
+## Conclusiones y siguientes experimentos
+
+{{ conclusion }}
+
+{% if quality %}La exactitud anidada retrospectiva es {{ percent(quality.summary.classification.accuracy) }} en {{ quality.summary.videos }} clips de desarrollo ({{ quality.error_reading }}).{% if final %} El modelo final alcanza {{ percent(final.test.final.all.accuracy) }} en los {{ facts.test_clips }} clips del test histórico: {{ final.error_groups.values() | max }} de {{ final.frames.errors | length }} errores son de {{ (final.error_groups | dictsort(by='value', reverse=True))[0][0] }}.{% endif %} Son evaluaciones de alcance distinto; la concentración de errores por fuente limita ambas lecturas.{% endif %}
+
+Se realizaron ambos bonus: segmentación de instancias con superficie calculada desde máscaras y una cabeza nueva con extractor congelado.
+
+Los siguientes pasos serían ampliar el test externo con un revisor independiente de etiquetas y segmentos elegidos por mostrar la actividad, completar la evaluación humana preparada y, en una plataforma real, medir el uso con usuarios. La utilidad comercial y la satisfacción de usuarios permanecen sin evaluar.
+
+## Referencias
+
+- Soomro, Zamir y Shah. UCF101, 2012. https://arxiv.org/abs/1212.0402
+- Howard y colaboradores. Searching for MobileNetV3, 2019. https://arxiv.org/abs/1905.02244
+- He, Gkioxari, Dollár y Girshick. Mask R-CNN, 2017. https://arxiv.org/abs/1703.06870
+- Descargas oficiales UCF101. https://www.crcv.ucf.edu/THUMOS14/download.html
+- Torchvision, MobileNetV3-Large y pesos ImageNet. https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_large.html
+- Torchvision, Mask R-CNN ResNet-50-FPN y pesos COCO. https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.maskrcnn_resnet50_fpn.html
+
+- Radford y colaboradores. Learning Transferable Visual Models From Natural Language Supervision, 2021. https://arxiv.org/abs/2103.00020
+- Tong y colaboradores. VideoMAE, 2022. https://arxiv.org/abs/2203.12602
+- PyTorch. Transfer Learning for Computer Vision Tutorial. https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html
+- COCO 2017, descargas y condiciones. https://cocodataset.org/#download y https://cocodataset.org/#termsofuse
+
+- Cawley y Talbot (2010), sobre sesgo de selección y evaluación: https://jmlr.org/papers/v11/cawley10a.html

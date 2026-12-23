@@ -1,0 +1,29 @@
+frame,class,confidence
+1,lakeside,0.4112813
+2,lakeside,0.19070132
+3,lakeside,0.1511941
+4,lakeside,0.11524561
+5,lakeside,0.089532465
+6,dam,0.06912928
+7,lakeside,0.14562221
+8,chain saw,0.08857123
+9,lakeside,0.15126584
+10,seashore,0.111597285
+11,seashore,0.25191146
+12,seashore,0.1938471
+13,sandbar,0.12943774
+14,sandbar,0.46494657
+15,sandbar,0.32177967
+16,seashore,0.3088802
+17,seashore,0.15998867
+18,seashore,0.22234155
+19,aircraft carrier,0.120063975
+20,lakeside,0.17159225
+21,lakeside,0.08274909
+22,aircraft carrier,0.1973284
+23,aircraft carrier,0.09940044
+24,aircraft carrier,0.098654926
+25,pier,0.09873238
+26,seashore,0.16436793
+27,lakeside,0.19180211
+28,pier,0.1466696

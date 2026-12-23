@@ -1,0 +1,40 @@
+frame,class,confidence
+1,paddle,0.26955274
+2,speedboat,0.27519882
+3,paddle,0.10613746
+4,paddle,0.085922845
+5,paddle,0.368622
+6,paddle,0.1077156
+7,speedboat,0.12019624
+8,speedboat,0.26688674
+9,paddle,0.49266553
+10,paddle,0.44194004
+11,paddle,0.15989357
+12,container ship,0.13468184
+13,paddle,0.30203897
+14,container ship,0.35887465
+15,paddle,0.19982406
+16,paddle,0.39055595
+17,speedboat,0.16327143
+18,container ship,0.38438806
+19,paddle,0.11095647
+20,container ship,0.14188665
+21,paddle,0.22078297
+22,container ship,0.23765881
+23,container ship,0.63582486
+24,container ship,0.32651347
+25,paddle,0.27101645
+26,paddle,0.19240941
+27,container ship,0.13484761
+28,paddle,0.3640854
+29,paddle,0.1651797
+30,speedboat,0.13650174
+31,container ship,0.1703589
+32,container ship,0.1304111
+33,speedboat,0.20421332
+34,paddle,0.15844835
+35,sea lion,0.09103253
+36,paddle,0.2032472
+37,paddle,0.12745818
+38,speedboat,0.1257925
+39,container ship,0.18217692

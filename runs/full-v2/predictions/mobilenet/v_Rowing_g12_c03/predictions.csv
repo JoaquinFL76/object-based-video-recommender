@@ -1,0 +1,20 @@
+frame,class,confidence
+1,speedboat,0.055896115
+2,canoe,0.46733478
+3,canoe,0.29377797
+4,canoe,0.26334995
+5,macaque,0.090592146
+6,paddle,0.5733881
+7,paddle,0.48341495
+8,paddle,0.43025756
+9,paddle,0.2266996
+10,canoe,0.08787279
+11,canoe,0.111505054
+12,paddle,0.508878
+13,tank,0.15872619
+14,speedboat,0.124869734
+15,parallel bars,0.07231257
+16,tub,0.05386138
+17,parallel bars,0.053210884
+18,speedboat,0.2632897
+19,speedboat,0.15421982

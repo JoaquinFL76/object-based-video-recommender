@@ -1,0 +1,69 @@
+frame,class,confidence
+1,paddle,0.55901927
+2,paddle,0.7246704
+3,swimming trunks,0.12704849
+4,swimming trunks,0.2112658
+5,canoe,0.30872315
+6,paddle,0.37393832
+7,paddle,0.23064207
+8,swimming trunks,0.051849097
+9,canoe,0.1457143
+10,paddle,0.31448233
+11,paddle,0.25181666
+12,paddle,0.10833357
+13,bikini,0.093839556
+14,paddle,0.22311108
+15,paddle,0.39443064
+16,paddle,0.5020263
+17,vizsla,0.09460394
+18,paddle,0.12722272
+19,canoe,0.31504336
+20,paddle,0.412518
+21,swimming trunks,0.11583739
+22,swimming trunks,0.12897095
+23,canoe,0.25471804
+24,canoe,0.1115407
+25,paddle,0.3043357
+26,swimming trunks,0.13177055
+27,canoe,0.117124714
+28,paddle,0.32547915
+29,paddle,0.35005563
+30,swimming trunks,0.26642454
+31,swimming trunks,0.17799336
+32,paddle,0.43888807
+33,paddle,0.34482336
+34,paddle,0.24181342
+35,swimming trunks,0.17431296
+36,swimming trunks,0.13267273
+37,paddle,0.32831895
+38,paddle,0.29446325
+39,swimming trunks,0.099819
+40,swimming trunks,0.31484058
+41,canoe,0.27548358
+42,paddle,0.2411045
+43,paddle,0.156939
+44,swimming trunks,0.07710534
+45,paddle,0.23779857
+46,paddle,0.37409928
+47,paddle,0.37609833
+48,canoe,0.13787583
+49,canoe,0.07422897
+50,paddle,0.2833014
+51,paddle,0.23807839
+52,paddle,0.16734941
+53,Ibizan hound,0.18266225
+54,paddle,0.21845855
+55,paddle,0.26759177
+56,swimming trunks,0.10993777
+57,neck brace,0.16323632
+58,paddle,0.15885846
+59,paddle,0.54651403
+60,paddle,0.1922137
+61,paddle,0.1533923
+62,swimming trunks,0.14088036
+63,paddle,0.3477311
+64,paddle,0.27098575
+65,paddle,0.14878695
+66,swimming trunks,0.41743788
+67,canoe,0.45442647
+68,paddle,0.4618862

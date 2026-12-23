@@ -1,0 +1,21 @@
+frame,class,confidence
+1,tank,0.116079055
+2,tank,0.10127072
+3,revolver,0.10454927
+4,speedboat,0.13064139
+5,revolver,0.06203007
+6,amphibian,0.12552802
+7,mousetrap,0.096415155
+8,carpenter's kit,0.096825525
+9,paddle,0.30058578
+10,go-kart,0.5444909
+11,chain,0.08037435
+12,speedboat,0.060423303
+13,carpenter's kit,0.07257368
+14,racer,0.21595682
+15,tank,0.16651185
+16,speedboat,0.10229057
+17,television,0.12758309
+18,mousetrap,0.122472055
+19,racer,0.18285763
+20,television,0.1287672

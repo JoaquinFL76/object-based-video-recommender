@@ -1,0 +1,108 @@
+{
+  "vision.py": {
+    "historical_file": "vision_v2.py.txt",
+    "historical_sha256": "9db688f36c8a0cda3fdaae752f4464bccc9cda3d0a66f16845d6a878fb5d8253",
+    "current_sha256": "0c0d19539562218b2c7495e2b09be7a39d1739e726f8068e192a0e6c60ad9048",
+    "reason": "Revisión de robustez y contratos; no se reescriben resultados ni procedencia histórica.",
+    "validation": "Pruebas de caracterización, inferencia y validación final.",
+    "comment_revision": {
+      "file": "vision_v3.py.txt",
+      "sha256": "0c0d19539562218b2c7495e2b09be7a39d1739e726f8068e192a0e6c60ad9048",
+      "current_sha256": "389fbc1cfe105cc0f3c4e933cee907c6655a8ef40d1118394871e91f8c46c83c",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "transfer.py": {
+    "historical_file": "transfer_v2.py.txt",
+    "historical_sha256": "7ca212fc43a2bb322b0c8e7ae5a31c8e323d32c1b0be4f9fc9ae48b7c47d84ce",
+    "current_sha256": "ffa423bce825f80e5ef2cc991f774199787c97aa548d8ab8e0ffe5a7e3ec5d44",
+    "reason": "Revisión de robustez y contratos; no se reescriben resultados ni procedencia histórica.",
+    "validation": "Pruebas de caracterización, inferencia y validación final.",
+    "comment_revision": {
+      "file": "transfer_v3.py.txt",
+      "sha256": "ffa423bce825f80e5ef2cc991f774199787c97aa548d8ab8e0ffe5a7e3ec5d44",
+      "current_sha256": "24df0518861366fc98c80f7c0858528ac88a670f067c5d6b3df726e4ea25d355",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "grouped_cv.py": {
+    "comment_revision": {
+      "file": "grouped_cv_estudios.py.txt",
+      "sha256": "063e2317b9b8ad710fc712ba7fe902ac85772a098a723ecd46568aa911443883",
+      "current_sha256": "69aac59a423382d8248f8382d9b09a9b16d28e38262f27093028b068cbdb0fa3",
+      "import_changes": [
+        [
+          "from .settings import ROOT, digest_file, load_run, write_json\n",
+          "from .settings import ROOT, load_run, write_json\nfrom .source_provenance import source_digest as digest_file\n"
+        ]
+      ],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "nested_evaluation.py": {
+    "comment_revision": {
+      "file": "nested_evaluation_estudios.py.txt",
+      "sha256": "9ab3ba56152d6f45abddfce7ff228ca52f4d4463e79b3030fa2dc532beafa312",
+      "current_sha256": "b4a8cf7eb51330c288ee1d48718a5ee2fbd9620b647ec176bb814475aba0d680",
+      "import_changes": [
+        [
+          "from .settings import ROOT, digest_file, write_json\n",
+          "from .settings import ROOT, write_json\nfrom .source_provenance import source_digest as digest_file\n"
+        ]
+      ],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "event_study.py": {
+    "comment_revision": {
+      "file": "event_study_estudios.py.txt",
+      "sha256": "32ea82f9c9a4fb8dc9b05361a450b274d1279136d6df00c0a7a46295fb098430",
+      "current_sha256": "288eff06e0e6c679b31052480a4bfc7daae1a1a01a0f53090711ffb79d63bb64",
+      "import_changes": [
+        [
+          "from .settings import ROOT, load_run, digest_file, write_json\n",
+          "from .settings import ROOT, load_run, write_json\nfrom .source_provenance import source_digest as digest_file\n"
+        ]
+      ],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "core.py": {
+    "comment_revision": {
+      "file": "core_estudios.py.txt",
+      "sha256": "89d61b4ac9ce4a274b9dc9ad0a562714ebe809d913bca7c52eb93f3aae6266f9",
+      "current_sha256": "fdbb59fe447795849586717bf0a9d5f0d67a5a505ff870352f6e47995269be16",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "modeling.py": {
+    "comment_revision": {
+      "file": "modeling_estudios.py.txt",
+      "sha256": "53eb84318e6b9aee288a21300dcee84ccff65a7afaf3f1754d50f485c7268d53",
+      "current_sha256": "720c1ff4e3fa9c40ced35aa9ad7196b4c52aa954a6e4920fd0616c09136bcc46",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "inference.py": {
+    "comment_revision": {
+      "file": "inference_estudios.py.txt",
+      "sha256": "69a4498657bc528e637d74575e06a1cf7f9a18656725b293a3ccf1e2d9a57a4b",
+      "current_sha256": "af6d34b0bcfdacdb253c88f9c1219ade14665dfb497efb11c575c37b6252d6ea",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  },
+  "../scripts/study_training_coverage.py": {
+    "comment_revision": {
+      "file": "study_training_coverage_estudio.py.txt",
+      "sha256": "f6dfa73b549b7bcf464722b624efc2858ede3380b3e4f78fa8ccfdbfa1ced569",
+      "current_sha256": "49ff3074be40b5561b989959ef47ea5ad6a5062d9f5166da9449338e7fcda22c",
+      "import_changes": [],
+      "reason": "Revisión de comentarios y docstrings en español; el código es idéntico al que produjo los resultados."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+frame,class,confidence
+1,paddle,0.21080358
+2,speedboat,0.1115348
+3,speedboat,0.2582678
+4,speedboat,0.3395734
+5,speedboat,0.3351191
+6,speedboat,0.1705261
+7,speedboat,0.13727029
+8,speedboat,0.23070182
+9,speedboat,0.09962123
+10,speedboat,0.15110949
+11,speedboat,0.21572395
+12,paddle,0.22388747
+13,speedboat,0.21547626
+14,speedboat,0.375816
+15,speedboat,0.29341233
+16,speedboat,0.29032293
+17,web site,0.092747435
+18,web site,0.1419562
+19,screen,0.051977057
+20,web site,0.11201439
+21,trombone,0.07090271
+22,flute,0.23150976
+23,container ship,0.102206424
+24,flute,0.12820645
+25,flute,0.12309481
+26,container ship,0.2397437
+27,balance beam,0.05582621
+28,flute,0.11699193
+29,container ship,0.17730816

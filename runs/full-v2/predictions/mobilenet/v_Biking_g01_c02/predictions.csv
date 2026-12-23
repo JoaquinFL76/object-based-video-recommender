@@ -1,0 +1,11 @@
+frame,class,confidence
+1,moped,0.15402985
+2,tricycle,0.12779963
+3,unicycle,0.16164376
+4,bicycle-built-for-two,0.08702653
+5,mosque,0.15842026
+6,unicycle,0.05225616
+7,unicycle,0.25558457
+8,unicycle,0.264249
+9,unicycle,0.114043124
+10,unicycle,0.1390379

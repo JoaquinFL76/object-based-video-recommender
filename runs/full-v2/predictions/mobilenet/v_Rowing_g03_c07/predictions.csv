@@ -1,0 +1,41 @@
+frame,class,confidence
+1,web site,0.10321862
+2,web site,0.056911923
+3,aircraft carrier,0.0609439
+4,syringe,0.060133625
+5,lakeside,0.057608724
+6,lakeside,0.06291783
+7,syringe,0.08634156
+8,oboe,0.15056528
+9,bassoon,0.1005288
+10,aircraft carrier,0.065799154
+11,lakeside,0.123723224
+12,lakeside,0.10727477
+13,lakeside,0.13644476
+14,speedboat,0.13784996
+15,lakeside,0.15109372
+16,lakeside,0.17311937
+17,lakeside,0.115741655
+18,lakeside,0.3532134
+19,lakeside,0.059978966
+20,lakeside,0.23661317
+21,lakeside,0.2393418
+22,lakeside,0.13770212
+23,lakeside,0.13805272
+24,lakeside,0.19193064
+25,lakeside,0.116677955
+26,lakeside,0.15150873
+27,lakeside,0.20818293
+28,lakeside,0.31871682
+29,lakeside,0.5107352
+30,lakeside,0.38744575
+31,lakeside,0.30580014
+32,lakeside,0.16880187
+33,lakeside,0.21198829
+34,lakeside,0.16907255
+35,rule,0.08402968
+36,syringe,0.23288435
+37,rule,0.28622094
+38,rule,0.3781282
+39,flute,0.35392773
+40,rule,0.16298026

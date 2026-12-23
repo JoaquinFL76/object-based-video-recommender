@@ -1,0 +1,28 @@
+frame,class,confidence
+1,paddle,0.20568237
+2,lakeside,0.17816815
+3,lakeside,0.28309077
+4,speedboat,0.10985289
+5,lakeside,0.24843152
+6,lakeside,0.16124739
+7,lakeside,0.11169306
+8,lakeside,0.24457256
+9,lakeside,0.30152747
+10,lakeside,0.15280959
+11,lakeside,0.16072406
+12,lakeside,0.13721637
+13,lakeside,0.2034752
+14,lakeside,0.23240301
+15,lakeside,0.11941063
+16,lakeside,0.08041021
+17,lakeside,0.140826
+18,radio telescope,0.12614584
+19,planetarium,0.12002049
+20,radio telescope,0.064699665
+21,dam,0.04697979
+22,suspension bridge,0.09230721
+23,radio telescope,0.060206663
+24,radio telescope,0.08369269
+25,radio telescope,0.16979316
+26,suspension bridge,0.15256014
+27,steel arch bridge,0.08201547

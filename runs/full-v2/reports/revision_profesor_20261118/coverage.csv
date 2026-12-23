@@ -1,0 +1,4 @@
+split,videos,sources,categories,mobile_frames,mask_frames
+test,86,15,3,1515,762
+validation,100,15,3,1729,871
+train,247,43,3,4449,2241

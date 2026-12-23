@@ -1,0 +1,13 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.1846713
+2,unicycle,0.23159099
+3,bicycle-built-for-two,0.23476842
+4,tricycle,0.29193115
+5,tricycle,0.25386932
+6,tricycle,0.24500278
+7,tricycle,0.21658611
+8,mosque,0.12749162
+9,mosque,0.24380508
+10,mosque,0.16980663
+11,solar dish,0.08568913
+12,planetarium,0.17706186

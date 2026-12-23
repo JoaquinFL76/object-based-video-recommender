@@ -1,0 +1,15 @@
+frame,class,confidence
+1,speedboat,0.27447608
+2,speedboat,0.10763224
+3,speedboat,0.14226054
+4,speedboat,0.27270144
+5,speedboat,0.16471581
+6,amphibian,0.04555829
+7,aircraft carrier,0.09706459
+8,aircraft carrier,0.11577116
+9,amphibian,0.088294595
+10,aircraft carrier,0.06082586
+11,half track,0.16183582
+12,aircraft carrier,0.21259733
+13,photocopier,0.14308794
+14,stove,0.29969898

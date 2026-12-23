@@ -1,0 +1,6 @@
+{
+  "run_id": "full-v2",
+  "classifier": "probabilities",
+  "C": 100.0,
+  "recommender": "probabilities"
+}

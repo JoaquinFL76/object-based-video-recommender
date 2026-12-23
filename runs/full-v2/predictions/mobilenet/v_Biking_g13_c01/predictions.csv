@@ -1,0 +1,11 @@
+frame,class,confidence
+1,aircraft carrier,0.07675768
+2,unicycle,0.097344086
+3,unicycle,0.148272
+4,garbage truck,0.23008992
+5,tank,0.07957457
+6,trailer truck,0.21127093
+7,unicycle,0.20361578
+8,unicycle,0.35451868
+9,mobile home,0.3215104
+10,unicycle,0.14589486

@@ -1,0 +1,11 @@
+frame,class,confidence
+1,unicycle,0.48433143
+2,unicycle,0.20288798
+3,bicycle-built-for-two,0.25295064
+4,tricycle,0.2512713
+5,tricycle,0.26933217
+6,bicycle-built-for-two,0.24454364
+7,unicycle,0.3466297
+8,bicycle-built-for-two,0.35642058
+9,unicycle,0.26992887
+10,unicycle,0.2984049

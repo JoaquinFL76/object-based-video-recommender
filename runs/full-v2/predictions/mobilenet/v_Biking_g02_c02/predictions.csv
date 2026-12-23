@@ -1,0 +1,17 @@
+frame,class,confidence
+1,moped,0.30239412
+2,bicycle-built-for-two,0.38006252
+3,bicycle-built-for-two,0.3434965
+4,bicycle-built-for-two,0.3310887
+5,moped,0.23852734
+6,bicycle-built-for-two,0.17371061
+7,bicycle-built-for-two,0.33589152
+8,bicycle-built-for-two,0.37720302
+9,bicycle-built-for-two,0.2258187
+10,bicycle-built-for-two,0.24127035
+11,moped,0.24385193
+12,moped,0.51363146
+13,moped,0.25480518
+14,bicycle-built-for-two,0.16527125
+15,mountain bike,0.33038473
+16,bicycle-built-for-two,0.28522357

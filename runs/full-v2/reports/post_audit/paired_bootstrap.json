@@ -1,0 +1,57 @@
+{
+  "comparisons": [
+    {
+      "selected": "probabilities",
+      "alternative": "frequency",
+      "split": "validation",
+      "delta_p10": 0.028999999999999998,
+      "ci95": [
+        0.006928994370025239,
+        0.05408375850340136
+      ]
+    },
+    {
+      "selected": "probabilities",
+      "alternative": "confidence",
+      "split": "validation",
+      "delta_p10": 0.028000000000000004,
+      "ci95": [
+        0.005714285714285716,
+        0.06145833333333334
+      ]
+    },
+    {
+      "selected": "probabilities",
+      "alternative": "confidence_1fps",
+      "split": "validation",
+      "delta_p10": 0.04000000000000001,
+      "ci95": [
+        0.006059090909090909,
+        0.08958864795918364
+      ]
+    },
+    {
+      "selected": "probabilities",
+      "alternative": "mask_confidence",
+      "split": "validation",
+      "delta_p10": 0.027000000000000003,
+      "ci95": [
+        -0.012039141414141412,
+        0.07172424242424237
+      ]
+    },
+    {
+      "selected": "probabilities",
+      "alternative": "mask_area",
+      "split": "validation",
+      "delta_p10": 0.043,
+      "ci95": [
+        -0.007920792079207921,
+        0.09495783304745563
+      ]
+    }
+  ],
+  "iterations": 2000,
+  "method": "Paired query differences; groups sampled within category, retaining all clips of sampled groups.",
+  "limitation": "15 validation groups; exploratory post-audit comparison; no new model selection."
+}

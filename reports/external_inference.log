@@ -1,0 +1,28 @@
+{
+  "run_id": "full-v2",
+  "method": "probabilities",
+  "model": "347 vídeos de desarrollo",
+  "video_id": "v_Biking_g01_c01",
+  "category": "Biking",
+  "probabilities": {
+    "Biking": 0.9999604225158691,
+    "HorseRiding": 2.216688881162554e-05,
+    "Rowing": 1.745360168570187e-05
+  },
+  "probabilities_are_calibrated": false,
+  "nearest_train_cosine": 0.9458930311390522,
+  "validation_minimum_cosine": 0.26395941508857634,
+  "outside_validation_range": false,
+  "domain_note": "Similitud dentro del rango observado en validación; no garantiza pertenencia al dominio."
+}
+        video_id category  similarity
+v_Biking_g20_c02   Biking    0.945893
+v_Biking_g20_c03   Biking    0.935686
+v_Biking_g09_c01   Biking    0.929208
+v_Biking_g20_c05   Biking    0.921111
+v_Biking_g02_c05   Biking    0.912527
+v_Biking_g16_c04   Biking    0.907682
+v_Biking_g04_c02   Biking    0.906267
+v_Biking_g24_c04   Biking    0.905467
+v_Biking_g07_c01   Biking    0.901945
+v_Biking_g04_c05   Biking    0.900650

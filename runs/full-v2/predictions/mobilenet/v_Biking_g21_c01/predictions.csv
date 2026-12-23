@@ -1,0 +1,17 @@
+frame,class,confidence
+1,tricycle,0.50532514
+2,tricycle,0.24756166
+3,tricycle,0.6286403
+4,tricycle,0.221222
+5,moped,0.2199327
+6,tricycle,0.09083569
+7,mountain bike,0.20277295
+8,tricycle,0.52233285
+9,moped,0.39313203
+10,moped,0.47777185
+11,mountain bike,0.22415957
+12,mountain bike,0.25540116
+13,bicycle-built-for-two,0.17216608
+14,moped,0.1847018
+15,tricycle,0.16639853
+16,moped,0.214219

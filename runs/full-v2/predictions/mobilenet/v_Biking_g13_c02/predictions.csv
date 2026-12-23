@@ -1,0 +1,11 @@
+frame,class,confidence
+1,unicycle,0.40616181
+2,unicycle,0.38621557
+3,unicycle,0.22128022
+4,unicycle,0.16110803
+5,unicycle,0.34368998
+6,unicycle,0.22263294
+7,mobile home,0.05679688
+8,trailer truck,0.096284084
+9,forklift,0.08746666
+10,tank,0.23180096

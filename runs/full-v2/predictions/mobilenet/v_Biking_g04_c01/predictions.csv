@@ -1,0 +1,17 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.7847137
+2,bicycle-built-for-two,0.8271318
+3,bicycle-built-for-two,0.8163324
+4,bicycle-built-for-two,0.45301852
+5,bicycle-built-for-two,0.5151096
+6,bicycle-built-for-two,0.15311308
+7,unicycle,0.13961482
+8,unicycle,0.07755837
+9,bicycle-built-for-two,0.60704106
+10,bicycle-built-for-two,0.76426035
+11,bicycle-built-for-two,0.70207906
+12,bicycle-built-for-two,0.28407565
+13,bicycle-built-for-two,0.6788674
+14,bicycle-built-for-two,0.34058413
+15,photocopier,0.16092767
+16,bicycle-built-for-two,0.4636443

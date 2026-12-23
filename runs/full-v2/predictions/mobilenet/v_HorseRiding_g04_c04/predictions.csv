@@ -1,0 +1,14 @@
+frame,class,confidence
+1,hog,0.16672178
+2,hog,0.08553566
+3,tusker,0.15596622
+4,Scottish deerhound,0.11973791
+5,Scottish deerhound,0.21567869
+6,Scottish deerhound,0.22183673
+7,llama,0.06599026
+8,Bouvier des Flandres,0.05272729
+9,worm fence,0.06931558
+10,alp,0.0354199
+11,alp,0.20775515
+12,worm fence,0.06931048
+13,alp,0.17011596

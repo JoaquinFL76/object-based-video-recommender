@@ -1,0 +1,64 @@
+{
+  "run_id": "full-v2",
+  "majority_class": "HorseRiding",
+  "test": {
+    "accuracy": 0.38372093023255816,
+    "f1_macro": 0.18487394957983194,
+    "coverage": 1.0,
+    "report": {
+      "Biking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      "HorseRiding": {
+        "precision": 0.38372093023255816,
+        "recall": 1.0,
+        "f1-score": 0.5546218487394958,
+        "support": 33.0
+      },
+      "Rowing": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 29.0
+      },
+      "accuracy": 0.38372093023255816,
+      "macro avg": {
+        "precision": 0.12790697674418605,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.18487394957983194,
+        "support": 86.0
+      },
+      "weighted avg": {
+        "precision": 0.14724175229853975,
+        "recall": 0.38372093023255816,
+        "f1-score": 0.2128200117256205,
+        "support": 86.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        33,
+        0
+      ],
+      [
+        0,
+        29,
+        0
+      ]
+    ],
+    "abstentions_by_true_class": {
+      "Biking": 0,
+      "HorseRiding": 0,
+      "Rowing": 0
+    }
+  }
+}

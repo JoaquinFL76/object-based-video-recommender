@@ -1,0 +1,25 @@
+frame,class,confidence
+1,aircraft carrier,0.25898337
+2,aircraft carrier,0.21941924
+3,aircraft carrier,0.09799909
+4,aircraft carrier,0.23705891
+5,aircraft carrier,0.13169403
+6,aircraft carrier,0.30213904
+7,liner,0.06406061
+8,aircraft carrier,0.12836123
+9,liner,0.14642367
+10,liner,0.11972309
+11,liner,0.14233486
+12,submarine,0.05575578
+13,liner,0.13944793
+14,aircraft carrier,0.11264908
+15,aircraft carrier,0.11093516
+16,aircraft carrier,0.08736381
+17,seashore,0.1025057
+18,aircraft carrier,0.13033032
+19,fireboat,0.11296027
+20,aircraft carrier,0.16600119
+21,aircraft carrier,0.1502652
+22,seashore,0.11830478
+23,seashore,0.17987709
+24,fireboat,0.17952453

@@ -1,0 +1,37 @@
+frame,class,confidence
+1,unicycle,0.67827576
+2,unicycle,0.53674734
+3,bicycle-built-for-two,0.27808455
+4,unicycle,0.26133445
+5,unicycle,0.3774285
+6,unicycle,0.11540975
+7,unicycle,0.4603089
+8,garbage truck,0.14854781
+9,garbage truck,0.15859479
+10,garbage truck,0.07910223
+11,jinrikisha,0.18673697
+12,trailer truck,0.10014116
+13,unicycle,0.17485248
+14,seashore,0.11885283
+15,bicycle-built-for-two,0.106800355
+16,bicycle-built-for-two,0.1967376
+17,bicycle-built-for-two,0.25535238
+18,jinrikisha,0.30294788
+19,unicycle,0.46620888
+20,unicycle,0.37584677
+21,unicycle,0.10460411
+22,jinrikisha,0.34148487
+23,unicycle,0.23373057
+24,bicycle-built-for-two,0.19845377
+25,unicycle,0.32928672
+26,unicycle,0.25670162
+27,unicycle,0.33534387
+28,unicycle,0.21577038
+29,unicycle,0.1403818
+30,unicycle,0.22699593
+31,unicycle,0.4752784
+32,unicycle,0.3920192
+33,unicycle,0.21314953
+34,unicycle,0.10706286
+35,unicycle,0.1552038
+36,unicycle,0.38166642

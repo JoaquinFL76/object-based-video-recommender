@@ -1,0 +1,10 @@
+<section aria-labelledby="events-title">
+<h2 id="events-title">Comparación con eventos conocidos separados</h2>
+<p>Las {{ summary.relations }} relaciones revisadas se unen antes de dividir: {{ summary.components }} componentes, {{ summary.partition_videos.test }} vídeos de prueba y ninguna relación conocida cruzando particiones. La selección usa validación y una semilla prefijada. Es una reevaluación retrospectiva.</p>
+{{ html_tables.partitions }}
+<h3>Clasificación</h3>
+{{ html_tables.overview }}
+<h3>Recomendación</h3>
+{{ html_tables.retrieval }}
+<p>Los conjuntos de prueba comparten {{ summary.test_overlap }} vídeos; el nuevo incorpora {{ summary.test_added }} y retira {{ summary.test_removed }}. Las cifras no representan una diferencia emparejada. La CLI usa el modelo final. El anexo de robustez explica el protocolo y sus intervalos.</p>
+</section>

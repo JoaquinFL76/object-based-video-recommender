@@ -1,0 +1,15 @@
+{
+  "run_id": "full-v2",
+  "checkpoints": [
+    {
+      "file": "maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth",
+      "sha256": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0",
+      "bytes": 178090079
+    },
+    {
+      "file": "mobilenet_v3_large-5c1a4163.pth",
+      "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "bytes": 22132113
+    }
+  ]
+}

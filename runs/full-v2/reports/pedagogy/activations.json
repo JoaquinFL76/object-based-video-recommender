@@ -1,0 +1,64 @@
+{
+  "run_id": "full-v2",
+  "model": "MobileNetV3-Large IMAGENET1K_V2",
+  "state_sha256_before": "44b977493a4496810e462e8bad2c0819ed0d10d95c212d8dc20cf1df2cbacd4a",
+  "state_sha256_after": "44b977493a4496810e462e8bad2c0819ed0d10d95c212d8dc20cf1df2cbacd4a",
+  "selection": "Three known test cases; illustrative, not random; not a new evaluation",
+  "cases": [
+    {
+      "video_id": "v_Biking_g01_c01",
+      "source": "reports/documentos/assets/thumbs/v_Biking_g01_c01_first.jpg",
+      "source_sha256": "76ca0b8ac9deb633a3a7486fb34a2ac18c4106e048307b21c12c69ee86ee5b3b",
+      "top1": "bicycle-built-for-two",
+      "confidence": 0.2684707045555115,
+      "early_shape": [
+        16,
+        112,
+        112
+      ],
+      "late_shape": [
+        960,
+        7,
+        7
+      ]
+    },
+    {
+      "video_id": "v_HorseRiding_g01_c02",
+      "source": "reports/documentos/assets/thumbs/v_HorseRiding_g01_c02_first.jpg",
+      "source_sha256": "adc3f9d61b378aac6cdaf246e85bd5ba5d6567b96427b6d20a4e5350067ee55a",
+      "top1": "sorrel",
+      "confidence": 0.29639896750450134,
+      "early_shape": [
+        16,
+        112,
+        112
+      ],
+      "late_shape": [
+        960,
+        7,
+        7
+      ]
+    },
+    {
+      "video_id": "v_Rowing_g01_c01",
+      "source": "reports/documentos/assets/thumbs/v_Rowing_g01_c01_first.jpg",
+      "source_sha256": "8e53a51b17f3dac9d13e21e3bb001cfb6c3a9075e5c573791437bd0471fe9124",
+      "top1": "lakeside",
+      "confidence": 0.4112812280654907,
+      "early_shape": [
+        16,
+        112,
+        112
+      ],
+      "late_shape": [
+        960,
+        7,
+        7
+      ]
+    }
+  ],
+  "figures": {
+    "architecture_details.png": "8975b304a946e6ec72eec67da48e81a47830975cde029379b4d22f6f656e447d",
+    "activation_maps.png": "d56ab3e928e17317ef8add97e2127af79e7e8c096f009ad22ff581d53b77f4fa"
+  }
+}

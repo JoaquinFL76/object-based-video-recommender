@@ -1,0 +1,17 @@
+frame,class,confidence
+1,parallel bars,0.20192389
+2,horizontal bar,0.10588469
+3,park bench,0.063259356
+4,worm fence,0.13177775
+5,Appenzeller,0.1576985
+6,scoreboard,0.05785398
+7,horse cart,0.15478994
+8,unicycle,0.105924554
+9,tricycle,0.1065625
+10,park bench,0.101163104
+11,prison,0.10359825
+12,worm fence,0.10885834
+13,bicycle-built-for-two,0.15266363
+14,volleyball,0.12236968
+15,park bench,0.14562307
+16,horse cart,0.12690298

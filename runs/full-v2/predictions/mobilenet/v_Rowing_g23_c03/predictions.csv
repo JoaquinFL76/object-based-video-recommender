@@ -1,0 +1,22 @@
+frame,class,confidence
+1,monitor,0.120536976
+2,television,0.07938863
+3,submarine,0.04327122
+4,web site,0.038221296
+5,monitor,0.04809988
+6,scoreboard,0.047929727
+7,scoreboard,0.05220793
+8,web site,0.05822035
+9,rifle,0.042741947
+10,scoreboard,0.042575486
+11,submarine,0.052609228
+12,scoreboard,0.054854684
+13,submarine,0.04577606
+14,submarine,0.057342824
+15,paddle,0.05058531
+16,paddle,0.048377343
+17,monitor,0.052369263
+18,web site,0.059497345
+19,monitor,0.0687678
+20,web site,0.08514919
+21,web site,0.09657846

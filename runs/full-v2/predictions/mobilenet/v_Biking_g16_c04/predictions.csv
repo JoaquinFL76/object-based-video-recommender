@@ -1,0 +1,13 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.6371378
+2,bicycle-built-for-two,0.24245763
+3,sports car,0.30951437
+4,Model T,0.1454251
+5,sports car,0.11976748
+6,bicycle-built-for-two,0.19786769
+7,bicycle-built-for-two,0.29512948
+8,bicycle-built-for-two,0.15059818
+9,bicycle-built-for-two,0.48176834
+10,bicycle-built-for-two,0.16590258
+11,bicycle-built-for-two,0.19323042
+12,moped,0.17085724

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "unaltered_copy": {
+    "status": "passed",
+    "illustrative_frames": 3,
+    "figures_verified": 2,
+    "new_evaluation": false
+  },
+  "altered_figure_rejected": true,
+  "altered_prediction_rejected": true,
+  "original_files_modified": false
+}

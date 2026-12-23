@@ -1,0 +1,39 @@
+frame,class,confidence
+1,speedboat,0.29421553
+2,paddle,0.15123533
+3,speedboat,0.15641594
+4,paddle,0.17801213
+5,speedboat,0.23494895
+6,paddle,0.11504324
+7,speedboat,0.17478837
+8,gondola,0.2975341
+9,paddle,0.2667187
+10,paddle,0.23935468
+11,sea lion,0.15923902
+12,speedboat,0.20128226
+13,paddle,0.30275482
+14,speedboat,0.099674866
+15,monitor,0.14187258
+16,television,0.1505516
+17,television,0.19567378
+18,killer whale,0.17732012
+19,television,0.15330112
+20,television,0.10796338
+21,speedboat,0.098631345
+22,television,0.11240087
+23,lakeside,0.16359796
+24,television,0.17801344
+25,television,0.18645675
+26,television,0.12630947
+27,lakeside,0.17010897
+28,television,0.10652771
+29,speedboat,0.11492798
+30,television,0.23490414
+31,lakeside,0.116939664
+32,killer whale,0.29171175
+33,monitor,0.16141765
+34,monitor,0.12994182
+35,monitor,0.17473716
+36,television,0.108158946
+37,television,0.13759238
+38,monitor,0.14047754

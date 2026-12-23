@@ -1,0 +1,117 @@
+{
+  "protocol_sha256": "993d4cd74d1b89cd3e9a10fd94faa14fd10f280b2120dd78a6aab0b7d767bcfa",
+  "dataset_sha256": "8b0f3e4dc07a2c8eedab2be43063a54a8ee7f990896841c8c0d52107e4f9de4f",
+  "head_sha256": "fd79a0fe45b5859437700e0a8659b82032a23050ede5f74b46b6ae95cf172ee5",
+  "extractor_sha256": "7ca212fc43a2bb322b0c8e7ae5a31c8e323d32c1b0be4f9fc9ae48b7c47d84ce",
+  "encoder_sha256_before": "b8369f960bb2b0e2af3f2c97976a9a35f5c92ef566a5278dabaeeef37a73aeac",
+  "encoder_sha256_after": "b8369f960bb2b0e2af3f2c97976a9a35f5c92ef566a5278dabaeeef37a73aeac",
+  "frozen_encoder_verified": true,
+  "head_initial_sha256": "a3be959997db1f8966097a8b3d82d1a79b505394b44f9f87cd5ee2b44759a07b",
+  "head_final_sha256": "0d2e4a2ba230a6c6602ccba1c1888f6f7b31756da468521132c308a9de1462f1",
+  "labels": [
+    "person",
+    "bicycle",
+    "boat",
+    "horse"
+  ],
+  "selected_epoch": 60,
+  "seconds": 16.866529799997807,
+  "metrics": {
+    "train": {
+      "n": 160,
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          40
+        ]
+      ]
+    },
+    "validation": {
+      "n": 48,
+      "accuracy": 0.9583333333333334,
+      "f1_macro": 0.9582971014492754,
+      "confusion_matrix": [
+        [
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "test": {
+      "n": 48,
+      "accuracy": 0.9166666666666666,
+      "f1_macro": 0.9164393939393939,
+      "confusion_matrix": [
+        [
+          11,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          10,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          11
+        ]
+      ]
+    }
+  },
+  "trainable_parameters": 3844,
+  "frozen_parameters": 2971952,
+  "test_used_for_selection": false
+}

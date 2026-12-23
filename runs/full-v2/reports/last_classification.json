@@ -1,0 +1,12 @@
+{
+  "run_id": "full-v2",
+  "method": "mask_area",
+  "video_id": "v_Biking_g01_c01",
+  "category": "Biking",
+  "probabilities": {
+    "Biking": 0.9994508368143034,
+    "HorseRiding": 0.0003883800430379913,
+    "Rowing": 0.00016078314265859575
+  },
+  "probabilities_are_calibrated": false
+}

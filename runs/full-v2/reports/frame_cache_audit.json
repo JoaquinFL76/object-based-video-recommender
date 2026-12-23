@@ -1,0 +1,9 @@
+{
+  "run_id": "full-v2",
+  "sample_rule": "First clip by category and split (train and test), six clips",
+  "sample_size": 6,
+  "all_counts_equal": true,
+  "all_decoded_pixels_identical": true,
+  "maximum_probability_delta": 0.0,
+  "limitation": "Sample audit only; does not prove equivalence of every cached clip"
+}

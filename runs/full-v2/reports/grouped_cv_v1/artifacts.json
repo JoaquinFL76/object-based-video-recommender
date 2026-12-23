@@ -1,0 +1,11 @@
+{
+  "classification.csv": "b678a5987420928359cfda4e587c9c2ae38cde1ba022fc4079728f4935ca3df0",
+  "classification_folds.csv": "04979165fd5905016eb87888414536813d6f53ff4b3043cef23bf7de86dd10a7",
+  "final_model.joblib": "dd77f019eac444e906d241c2a78a01794bebe12131e3562f64ce3e384522b0d0",
+  "folds.csv": "0260e9cd3a63f9797e75c3270d65e9e448d45541f91e917a0c249f990f287634",
+  "protocol.json": "6ff5974744d8b7af4c9c9550f0469e9cade3bff3aadf96bc2ad9ee988f75bebe",
+  "recommendation.csv": "b47965adcf57aa3374b11b15bb8d44fc6a12676cb03456cae5b99787669cc11c",
+  "retrieval_folds.csv": "cdd7ff1e4be7c4d95924e839ad1389a44415fdf4ce4c228ca2ddf6cb1fb5eb75",
+  "selection.json": "5f3053ab84f51bb28b83d532f85f56332ad74f23164f4291520d32f96f906362",
+  "test.json": "9eceda119065994b3b9810bbb1a4b928547a55bf2e8cd519339aa4e46620048b"
+}

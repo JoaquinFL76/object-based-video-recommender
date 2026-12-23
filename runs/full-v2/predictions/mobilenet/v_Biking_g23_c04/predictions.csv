@@ -1,0 +1,31 @@
+frame,class,confidence
+1,unicycle,0.59539104
+2,unicycle,0.4846749
+3,unicycle,0.6133161
+4,unicycle,0.13912444
+5,unicycle,0.24919254
+6,unicycle,0.3620571
+7,unicycle,0.16232646
+8,traffic light,0.18129545
+9,unicycle,0.17142177
+10,maze,0.113512374
+11,unicycle,0.077210546
+12,pole,0.19221759
+13,pole,0.2557233
+14,pole,0.17843667
+15,flagpole,0.12192535
+16,pole,0.10303675
+17,pole,0.27529883
+18,lakeside,0.14737032
+19,lakeside,0.58102435
+20,mobile home,0.24603938
+21,lakeside,0.15871353
+22,unicycle,0.058681633
+23,mobile home,0.053465053
+24,lakeside,0.062395226
+25,lakeside,0.06848705
+26,unicycle,0.13064995
+27,lakeside,0.12189794
+28,lakeside,0.14647658
+29,lakeside,0.47490695
+30,flagpole,0.16618188

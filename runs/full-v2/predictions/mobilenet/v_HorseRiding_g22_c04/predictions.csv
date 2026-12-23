@@ -1,0 +1,17 @@
+frame,class,confidence
+1,prison,0.4364704
+2,prison,0.16984943
+3,turnstile,0.09462152
+4,turnstile,0.105428375
+5,prison,0.092732124
+6,library,0.11868568
+7,turnstile,0.19104087
+8,prison,0.16453245
+9,turnstile,0.079804815
+10,oxcart,0.0632168
+11,prison,0.21367653
+12,prison,0.24671386
+13,prison,0.07850758
+14,prison,0.18772571
+15,prison,0.13971585
+16,cinema,0.17472042

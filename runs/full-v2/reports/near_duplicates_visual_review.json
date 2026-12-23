@@ -1,0 +1,38 @@
+{
+  "run_id": "full-v2",
+  "assessor": "Inspection of contact sheets; no independent human validation",
+  "sheets_inspected": [
+    "near_duplicate_sheets/pairs_01.png",
+    "near_duplicate_sheets/pairs_02.png"
+  ],
+  "pairs_inspected": 15,
+  "confirmed_pairs": [
+    {
+      "video_a": "v_Biking_g05_c07",
+      "video_b": "v_Biking_g11_c02",
+      "assessment": "Nearly identical scene and framing; cross-split dependence confirmed visually"
+    },
+    {
+      "video_a": "v_Biking_g05_c06",
+      "video_b": "v_Biking_g11_c01",
+      "assessment": "Nearly identical scene and framing; cross-split dependence confirmed visually"
+    }
+  ],
+  "confirmed_group_links": [
+    [
+      "Biking_g05",
+      "Biking_g11"
+    ]
+  ],
+  "conservative_event_pair": [
+    "HorseRiding_g10",
+    "HorseRiding_g11"
+  ],
+  "other_pairs": "Rowing and other unflagged pairs share activity or context; inspected stills do not establish near-duplicate frames. Horse g10/g11 share a similar event and are excluded in conservative sensitivity.",
+  "limitations": [
+    "Static selected frames, not a full video-by-video semantic audit",
+    "Threshold is heuristic; unflagged pairs may still be related"
+  ],
+  "historical_partitions_unchanged": true,
+  "sensitivity": "See sensitivity_comparison.csv and sensitivity_summary.json"
+}

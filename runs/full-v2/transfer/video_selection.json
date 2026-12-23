@@ -1,0 +1,22 @@
+{
+  "C": 10,
+  "grid": [
+    {
+      "C": 0.1,
+      "validation_f1_macro": 0.8398914518317504
+    },
+    {
+      "C": 1,
+      "validation_f1_macro": 0.8627350427350428
+    },
+    {
+      "C": 10,
+      "validation_f1_macro": 0.8824656981436642
+    }
+  ],
+  "criterion": "validation F1 macro; tie lower C",
+  "manifest_sha256": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+  "features_sha256": "9aa7551aeb123029010baf9b154cfdfc79d2fc4525b11db901e8cae6a95a37e1",
+  "head_sha256": "fd79a0fe45b5859437700e0a8659b82032a23050ede5f74b46b6ae95cf172ee5",
+  "historical_winner_replaced": false
+}

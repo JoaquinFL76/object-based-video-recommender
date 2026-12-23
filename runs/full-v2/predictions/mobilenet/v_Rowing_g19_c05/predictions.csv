@@ -1,0 +1,32 @@
+frame,class,confidence
+1,lakeside,0.24749987
+2,lakeside,0.22717707
+3,seashore,0.20141159
+4,speedboat,0.15542293
+5,seashore,0.1470415
+6,speedboat,0.16119938
+7,lakeside,0.14815256
+8,speedboat,0.2662336
+9,speedboat,0.23840652
+10,killer whale,0.23735562
+11,speedboat,0.18967661
+12,killer whale,0.15067063
+13,speedboat,0.18742244
+14,killer whale,0.21758433
+15,speedboat,0.22015674
+16,speedboat,0.36728558
+17,speedboat,0.28344
+18,speedboat,0.49397266
+19,speedboat,0.469395
+20,speedboat,0.2967975
+21,killer whale,0.18432903
+22,speedboat,0.23685649
+23,speedboat,0.51646525
+24,speedboat,0.49688938
+25,speedboat,0.4785858
+26,speedboat,0.4918691
+27,speedboat,0.4507955
+28,speedboat,0.47524235
+29,speedboat,0.4358389
+30,speedboat,0.32746425
+31,speedboat,0.30853656

@@ -1,0 +1,18 @@
+frame,class,confidence
+1,unicycle,0.35934466
+2,jinrikisha,0.32778406
+3,prison,0.13959627
+4,jinrikisha,0.47600806
+5,jinrikisha,0.44417748
+6,jinrikisha,0.10183075
+7,streetcar,0.40403193
+8,palace,0.112578504
+9,prison,0.052854348
+10,gondola,0.17269748
+11,cliff,0.05775102
+12,jinrikisha,0.13511115
+13,jinrikisha,0.733728
+14,jinrikisha,0.16547453
+15,jinrikisha,0.19708967
+16,garbage truck,0.20624556
+17,moving van,0.29949394

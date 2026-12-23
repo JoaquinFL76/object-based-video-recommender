@@ -1,0 +1,31 @@
+frame,class,confidence
+1,airliner,0.15127884
+2,seashore,0.16393037
+3,airliner,0.24867994
+4,seashore,0.19228187
+5,seashore,0.15125336
+6,seashore,0.112646
+7,speedboat,0.1418717
+8,airliner,0.08319561
+9,aircraft carrier,0.06349937
+10,harmonica,0.20093435
+11,harmonica,0.09255744
+12,aircraft carrier,0.120845884
+13,aircraft carrier,0.102795914
+14,flute,0.21200341
+15,speedboat,0.07580153
+16,aircraft carrier,0.09960211
+17,flute,0.14040183
+18,harmonica,0.120850004
+19,balance beam,0.10560236
+20,speedboat,0.10294111
+21,speedboat,0.3700444
+22,ski,0.27084044
+23,speedboat,0.19657706
+24,speedboat,0.14028634
+25,speedboat,0.12769148
+26,seashore,0.058359507
+27,aircraft carrier,0.0810231
+28,harmonica,0.16682795
+29,harmonica,0.39847985
+30,trombone,0.30205423

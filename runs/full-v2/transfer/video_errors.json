@@ -1,0 +1,92 @@
+{
+  "classifier_sha256": "be981b1e576a7be29aab8460148465f09e6d9be028221d50349dfe642383463b",
+  "labels": [
+    "Biking",
+    "HorseRiding",
+    "Rowing"
+  ],
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0
+    ],
+    [
+      0,
+      31,
+      2
+    ],
+    [
+      2,
+      1,
+      26
+    ]
+  ],
+  "classification_report": {
+    "Biking": {
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1-score": 0.96,
+      "support": 24.0
+    },
+    "HorseRiding": {
+      "precision": 0.96875,
+      "recall": 0.9393939393939394,
+      "f1-score": 0.9538461538461539,
+      "support": 33.0
+    },
+    "Rowing": {
+      "precision": 0.9285714285714286,
+      "recall": 0.896551724137931,
+      "f1-score": 0.9122807017543859,
+      "support": 29.0
+    },
+    "accuracy": 0.9418604651162791,
+    "macro avg": {
+      "precision": 0.9401327838827839,
+      "recall": 0.9453152211772902,
+      "f1-score": 0.9420422852001801,
+      "support": 86.0
+    },
+    "weighted avg": {
+      "precision": 0.9424554370048556,
+      "recall": 0.9418604651162791,
+      "f1-score": 0.9415472491604683,
+      "support": 86.0
+    }
+  },
+  "n_errors": 5,
+  "total": 86,
+  "errors": [
+    {
+      "video_id": "v_HorseRiding_g12_c01",
+      "category": "HorseRiding",
+      "group": "HorseRiding_g12",
+      "predicted": "Rowing"
+    },
+    {
+      "video_id": "v_HorseRiding_g12_c02",
+      "category": "HorseRiding",
+      "group": "HorseRiding_g12",
+      "predicted": "Rowing"
+    },
+    {
+      "video_id": "v_Rowing_g17_c02",
+      "category": "Rowing",
+      "group": "Rowing_g17",
+      "predicted": "Biking"
+    },
+    {
+      "video_id": "v_Rowing_g17_c03",
+      "category": "Rowing",
+      "group": "Rowing_g17",
+      "predicted": "HorseRiding"
+    },
+    {
+      "video_id": "v_Rowing_g17_c06",
+      "category": "Rowing",
+      "group": "Rowing_g17",
+      "predicted": "Biking"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "run_id": "full-v2",
+  "method": "confidence_1fps",
+  "manifest_sha256": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+  "feature_sha256": "403c6ef81a70362fa1e820951a3e3e705be7b3119bf3b868500eed78577c2422",
+  "vision_signature": "e39395f25b5c7181c9d3255b335953e2d9f8e378642adef4eb570b973e6800de",
+  "extractor_sha256": "9db688f36c8a0cda3fdaae752f4464bccc9cda3d0a66f16845d6a878fb5d8253"
+}

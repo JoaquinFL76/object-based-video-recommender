@@ -1,0 +1,21 @@
+frame,class,confidence
+1,boathouse,0.15061504
+2,boathouse,0.07174994
+3,parallel bars,0.10051074
+4,parallel bars,0.102784336
+5,canoe,0.054209955
+6,speedboat,0.051142894
+7,speedboat,0.05875357
+8,paddle,0.14614372
+9,speedboat,0.098304726
+10,balance beam,0.07313613
+11,paddle,0.14934798
+12,lakeside,0.1342135
+13,paddle,0.28235814
+14,paddle,0.07225423
+15,paddle,0.3028541
+16,paddle,0.101613484
+17,lakeside,0.08200836
+18,submarine,0.08355838
+19,breakwater,0.056257214
+20,speedboat,0.42595178

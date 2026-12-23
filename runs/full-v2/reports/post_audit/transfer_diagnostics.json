@@ -1,0 +1,11 @@
+{
+  "crop_test_correct": 44,
+  "crop_test_n": 48,
+  "accuracy": 0.9166666666666666,
+  "accuracy_wilson95": [
+    0.8044669820963272,
+    0.9671162431819081
+  ],
+  "mean_tenth_cosine": 0.9786051061264304,
+  "limitation": "Four-way softmax forces one known object; no background class or multilabel annotations. Wilson interval concerns crop accuracy, not macro-F1. Background and multilabel require a new labelled experiment."
+}

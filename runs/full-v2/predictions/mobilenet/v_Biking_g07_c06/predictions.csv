@@ -1,0 +1,17 @@
+frame,class,confidence
+1,unicycle,0.3785146
+2,worm fence,0.13869451
+3,jinrikisha,0.1782752
+4,unicycle,0.23058826
+5,unicycle,0.43730283
+6,bicycle-built-for-two,0.38141492
+7,bicycle-built-for-two,0.061279953
+8,bannister,0.14876457
+9,racket,0.07549364
+10,television,0.35138562
+11,television,0.4408037
+12,television,0.13120562
+13,television,0.17319798
+14,moving van,0.5137101
+15,moving van,0.3103848
+16,television,0.24013022

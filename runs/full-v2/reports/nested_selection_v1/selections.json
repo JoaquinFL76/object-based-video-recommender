@@ -1,0 +1,32 @@
+[
+  {
+    "outer_fold": 0,
+    "classifier": "probabilities",
+    "C": 100.0,
+    "recommender": "probabilities"
+  },
+  {
+    "outer_fold": 1,
+    "classifier": "probabilities",
+    "C": 10.0,
+    "recommender": "probabilities"
+  },
+  {
+    "outer_fold": 2,
+    "classifier": "probabilities",
+    "C": 1000.0,
+    "recommender": "probabilities"
+  },
+  {
+    "outer_fold": 3,
+    "classifier": "probabilities",
+    "C": 1.0,
+    "recommender": "probabilities"
+  },
+  {
+    "outer_fold": 4,
+    "classifier": "probabilities",
+    "C": 10.0,
+    "recommender": "probabilities"
+  }
+]

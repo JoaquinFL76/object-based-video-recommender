@@ -1,0 +1,35 @@
+frame,class,confidence
+1,lakeside,0.20922154
+2,lakeside,0.25309864
+3,lakeside,0.2105005
+4,lakeside,0.17143917
+5,lakeside,0.23009133
+6,lakeside,0.23913309
+7,lakeside,0.27111965
+8,lakeside,0.22875361
+9,lakeside,0.16364044
+10,lakeside,0.31568134
+11,lakeside,0.062089447
+12,web site,0.06789305
+13,fireboat,0.1334908
+14,book jacket,0.058027305
+15,web site,0.045683436
+16,book jacket,0.053665202
+17,book jacket,0.18854924
+18,hippopotamus,0.13573536
+19,paddle,0.13652381
+20,rotisserie,0.08455236
+21,paddle,0.15925194
+22,hippopotamus,0.27096543
+23,web site,0.06527549
+24,hippopotamus,0.2094733
+25,hippopotamus,0.18075518
+26,book jacket,0.05662253
+27,web site,0.044287648
+28,book jacket,0.07922291
+29,hippopotamus,0.038494892
+30,web site,0.08926618
+31,television,0.12023138
+32,hippopotamus,0.12803866
+33,canoe,0.12826592
+34,paddle,0.12439651

@@ -1,0 +1,9 @@
+{
+  "run_id": "full-v2",
+  "classifier": "probabilities",
+  "recommender": "probabilities",
+  "criterion": "Classifier: operational validation macro-F1 (abstentions count as errors). Recommender: validation coverage, then P@10. Fixed method order breaks ties.",
+  "selected_before_v2_test_evaluation": true,
+  "historical_test_already_inspected": true,
+  "manifest_sha256": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1"
+}

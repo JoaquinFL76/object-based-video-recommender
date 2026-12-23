@@ -1,0 +1,23 @@
+frame,class,confidence
+1,breakwater,0.0879384
+2,porcupine,0.07776711
+3,lumbermill,0.10142031
+4,unicycle,0.12648049
+5,patio,0.07396334
+6,unicycle,0.16759865
+7,breakwater,0.049123436
+8,bicycle-built-for-two,0.08374359
+9,trailer truck,0.062789366
+10,dam,0.08859723
+11,bobsled,0.17623739
+12,unicycle,0.49895036
+13,unicycle,0.25720745
+14,trailer truck,0.3134254
+15,jinrikisha,0.06359043
+16,unicycle,0.40839523
+17,unicycle,0.44890904
+18,jinrikisha,0.29459926
+19,aircraft carrier,0.09425375
+20,mountain bike,0.13598666
+21,jinrikisha,0.17912327
+22,unicycle,0.6569937

@@ -1,0 +1,16 @@
+{
+  "status": "measured_not_service_benchmark",
+  "notebook_sha256": "4c5a39a3c8ecd3e02d7d592409fe724a2fa9b062bce2172b2d47308d73b1987b",
+  "values": {
+    "extraction_seconds": 1.187,
+    "mobile_load_and_inference_seconds": 50.775,
+    "mask_load_and_single_frame_seconds": 7.397,
+    "catalogue_p50_ms": 111.72,
+    "catalogue_p95_ms": 194.88,
+    "demo_frames": 10,
+    "real_extraction": true
+  },
+  "catalogue_repetitions": 20,
+  "scope": "One real clip extraction; model load plus inference; one Mask frame; by-ID retrieval including disk and provenance checks",
+  "limits": "Different workloads; no SLA; no steady-state inference latency claim; cache and startup affect timings"
+}

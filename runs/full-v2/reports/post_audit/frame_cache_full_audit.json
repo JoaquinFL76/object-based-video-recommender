@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "videos": 433,
+  "frames": 7693,
+  "all_decoded_pixels_identical": true,
+  "extractor_sha256": "9db688f36c8a0cda3fdaae752f4464bccc9cda3d0a66f16845d6a878fb5d8253",
+  "source_manifest_sha256": "60f43e8fbcb95302701fc38e645e7bed60ee72796c237b07607428d813f152e1",
+  "method": "Re-extract every original clip with the delivered v2 extractor at 2 fps / 224x224. Compare every decoded JPEG pixel and frame count to the historical cache. No path markers rewritten; no claim of new CNN inference."
+}

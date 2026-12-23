@@ -1,0 +1,17 @@
+frame,class,confidence
+1,tank,0.08743
+2,plow,0.07568073
+3,tank,0.120319456
+4,worm fence,0.07785954
+5,oxcart,0.20537312
+6,oxcart,0.051156204
+7,Saluki,0.07825629
+8,maze,0.05171409
+9,tank,0.05656651
+10,tank,0.05921132
+11,tank,0.2153251
+12,tank,0.24996734
+13,tank,0.36161336
+14,Scottish deerhound,0.07303418
+15,lakeside,0.08065735
+16,maze,0.20609483

@@ -1,0 +1,11 @@
+{
+  "run_id": "full-v2",
+  "frames_scanned": 7693,
+  "cross_split_video_pairs": 18254,
+  "minimum_distance": 2,
+  "flagged_pairs": 2,
+  "rule": "At least two matches at distance <=10 with distinct frames on both sides, or minimum <=6, 256-bit dHash",
+  "hash_definition": "16 rows x 16 adjacent horizontal comparisons on 17x16 grayscale LANCZOS",
+  "split_changes": false,
+  "limitation": "Heuristic candidate screening; neither proof of no leakage nor semantic duplicate ground truth"
+}

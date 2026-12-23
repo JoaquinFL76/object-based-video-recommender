@@ -1,0 +1,7 @@
+### Comprobación anidada y diversidad
+
+Se evalúa la selección en cinco pliegues externos sobre {{ quality.summary.videos }} clips de desarrollo y {{ quality.summary.components }} componentes conocidas. Cada ajuste repite internamente la receta final: cinco pliegues y tres repeticiones, {{ number(quality.summary.inner_fits,0) }} ajustes internos. El test histórico queda fuera.
+
+{{ quality.tables.compact }}
+
+Los errores anidados se concentran por fuente: {{ quality.error_reading }}. El límite de un clip por componente aumenta la diversidad y reduce la coincidencia de categoría. Son resultados retrospectivos del procedimiento, no del modelo final en datos nuevos. Protocolo, intervalos exploratorios, estabilidad de C y predicciones están en ANEXO_ROBUSTEZ.md y en el cuaderno.

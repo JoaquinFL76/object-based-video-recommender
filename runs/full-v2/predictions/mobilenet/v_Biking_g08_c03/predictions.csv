@@ -1,0 +1,14 @@
+frame,class,confidence
+1,streetcar,0.080398425
+2,drilling platform,0.0898714
+3,slot,0.17602798
+4,jinrikisha,0.10928943
+5,trailer truck,0.33744088
+6,trailer truck,0.12565967
+7,cab,0.07773854
+8,trailer truck,0.1555137
+9,jinrikisha,0.045641173
+10,limousine,0.15242665
+11,limousine,0.057185277
+12,restaurant,0.06487329
+13,limousine,0.08422929

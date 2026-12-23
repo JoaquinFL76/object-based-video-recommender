@@ -1,0 +1,41 @@
+frame,class,confidence
+1,speedboat,0.70024973
+2,speedboat,0.58076435
+3,speedboat,0.17601803
+4,aircraft carrier,0.24844505
+5,aircraft carrier,0.10304086
+6,speedboat,0.19175081
+7,speedboat,0.21917737
+8,speedboat,0.19443105
+9,speedboat,0.063526675
+10,amphibian,0.07639497
+11,aircraft carrier,0.25764686
+12,aircraft carrier,0.12095326
+13,dam,0.18916628
+14,pier,0.13301904
+15,boathouse,0.08422596
+16,boathouse,0.14431778
+17,dam,0.13002056
+18,boathouse,0.0930932
+19,aircraft carrier,0.22800855
+20,boathouse,0.124320306
+21,aircraft carrier,0.3492472
+22,aircraft carrier,0.11548486
+23,amphibian,0.25882247
+24,boathouse,0.12544271
+25,speedboat,0.20939484
+26,dock,0.11788667
+27,boathouse,0.09653422
+28,boathouse,0.18131332
+29,boathouse,0.12882677
+30,speedboat,0.28637147
+31,speedboat,0.26780108
+32,yawl,0.10696917
+33,speedboat,0.15703046
+34,speedboat,0.24513787
+35,speedboat,0.25000682
+36,speedboat,0.51184505
+37,killer whale,0.24870026
+38,amphibian,0.12163401
+39,speedboat,0.16789962
+40,speedboat,0.19813135

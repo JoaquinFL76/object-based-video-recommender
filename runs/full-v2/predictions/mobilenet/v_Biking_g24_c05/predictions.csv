@@ -1,0 +1,17 @@
+frame,class,confidence
+1,passenger car,0.16471991
+2,moving van,0.07975139
+3,moving van,0.41748354
+4,gondola,0.08420041
+5,submarine,0.16974325
+6,submarine,0.15943147
+7,moving van,0.094492346
+8,streetcar,0.18667565
+9,unicycle,0.34830773
+10,prison,0.14996305
+11,prison,0.44160348
+12,prison,0.23314694
+13,prison,0.12779085
+14,unicycle,0.21709555
+15,unicycle,0.55571306
+16,unicycle,0.29917994

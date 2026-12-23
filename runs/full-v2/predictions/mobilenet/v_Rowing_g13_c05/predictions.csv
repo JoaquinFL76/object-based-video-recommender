@@ -1,0 +1,16 @@
+frame,class,confidence
+1,paddle,0.40104547
+2,speedboat,0.2613386
+3,paddle,0.22985677
+4,paddle,0.2630244
+5,paddle,0.13130513
+6,paddle,0.18817195
+7,paddle,0.35185108
+8,paddle,0.33951023
+9,flamingo,0.5258994
+10,canoe,0.3988244
+11,paddle,0.26827538
+12,canoe,0.12049686
+13,canoe,0.3978925
+14,paddle,0.22824475
+15,canoe,0.22784217

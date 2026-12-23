@@ -1,0 +1,12 @@
+frame,class,confidence
+1,stretcher,0.1129932
+2,horse cart,0.24463642
+3,moped,0.24968167
+4,moped,0.4226146
+5,boathouse,0.07657477
+6,bicycle-built-for-two,0.27039117
+7,horse cart,0.05113568
+8,bicycle-built-for-two,0.618353
+9,horse cart,0.48767564
+10,suit,0.17598727
+11,Windsor tie,0.1290166

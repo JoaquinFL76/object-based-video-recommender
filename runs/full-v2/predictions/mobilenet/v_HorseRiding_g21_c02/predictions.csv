@@ -1,0 +1,11 @@
+frame,class,confidence
+1,tank,0.31866664
+2,tank,0.33650258
+3,tank,0.4251258
+4,aircraft carrier,0.28064093
+5,tank,0.3642731
+6,tank,0.38297814
+7,oxcart,0.0918994
+8,thresher,0.23046836
+9,lumbermill,0.14217202
+10,cliff,0.066738985

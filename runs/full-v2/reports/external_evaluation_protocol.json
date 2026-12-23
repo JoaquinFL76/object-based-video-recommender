@@ -1,0 +1,25 @@
+{
+  "status": "planned_not_executed",
+  "evaluated_external_videos": 0,
+  "historical_selection_sha256": "b42a4d58c4fdc19f9f10659b78dd981c197d94382ca836803b769546c1287b5f",
+  "purpose": "Prospective domain-shift pilot, separate from historical UCF test",
+  "proposed_sample": "At least 10 independent sources per category; no repeated creator/event across development and test",
+  "inclusion": "Actual Biking/HorseRiding/Rowing motion; 5-15s fixed segment; usable video license; semantic labels assigned before predictions",
+  "freeze_before_prediction": [
+    "source URL and license",
+    "creator/event IDs",
+    "start/end offsets",
+    "SHA256",
+    "labels by independent reviewer",
+    "model and extractor SHA256",
+    "exclusions and deduplication review"
+  ],
+  "metrics": [
+    "macro F1 and confusion",
+    "coverage and abstentions",
+    "P@10 with explicit eligible catalogue",
+    "uncertainty resampling independent source/event, not frames"
+  ],
+  "stop_rule": "No adjusting models, thresholds, inclusion or segment after inspecting predictions; report all failures",
+  "claims": "No external metric is reported until sources are fixed and independently checked. Reprocessing known files is only an inference smoke test."
+}

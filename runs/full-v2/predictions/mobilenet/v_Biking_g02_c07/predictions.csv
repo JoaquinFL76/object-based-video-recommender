@@ -1,0 +1,17 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.40217674
+2,bicycle-built-for-two,0.23944503
+3,jinrikisha,0.3597413
+4,bicycle-built-for-two,0.25668952
+5,bicycle-built-for-two,0.15997247
+6,mountain bike,0.13727179
+7,bicycle-built-for-two,0.25260404
+8,bicycle-built-for-two,0.20431055
+9,bicycle-built-for-two,0.34550202
+10,bicycle-built-for-two,0.18005687
+11,bicycle-built-for-two,0.20604968
+12,bicycle-built-for-two,0.16298859
+13,dogsled,0.2033692
+14,bicycle-built-for-two,0.3408061
+15,bicycle-built-for-two,0.40511474
+16,tricycle,0.16314462

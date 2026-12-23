@@ -1,0 +1,17 @@
+frame,class,confidence
+1,llama,0.08883765
+2,llama,0.092520244
+3,worm fence,0.105609745
+4,llama,0.13143198
+5,worm fence,0.0939113
+6,Arabian camel,0.10234438
+7,Arabian camel,0.11529928
+8,llama,0.08213216
+9,horse cart,0.038191505
+10,seashore,0.082496405
+11,llama,0.19604774
+12,worm fence,0.08340169
+13,worm fence,0.09732884
+14,worm fence,0.081467636
+15,worm fence,0.069827184
+16,warplane,0.053414207

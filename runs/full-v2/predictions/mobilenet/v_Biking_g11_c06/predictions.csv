@@ -1,0 +1,11 @@
+frame,class,confidence
+1,stretcher,0.12675199
+2,stretcher,0.11085713
+3,tricycle,0.069416046
+4,photocopier,0.062301554
+5,bicycle-built-for-two,0.094184965
+6,bicycle-built-for-two,0.081182875
+7,bicycle-built-for-two,0.09285639
+8,trailer truck,0.040482067
+9,tank,0.25868198
+10,submarine,0.15724409

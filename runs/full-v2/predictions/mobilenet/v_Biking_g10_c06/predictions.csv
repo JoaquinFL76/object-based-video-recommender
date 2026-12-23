@@ -1,0 +1,17 @@
+frame,class,confidence
+1,bicycle-built-for-two,0.50334907
+2,bicycle-built-for-two,0.52895993
+3,unicycle,0.04688374
+4,bicycle-built-for-two,0.49930003
+5,bicycle-built-for-two,0.40220195
+6,bicycle-built-for-two,0.70242524
+7,bicycle-built-for-two,0.54179704
+8,bicycle-built-for-two,0.77915716
+9,bicycle-built-for-two,0.6402031
+10,racket,0.13307016
+11,bicycle-built-for-two,0.44415972
+12,maze,0.14026682
+13,unicycle,0.34887803
+14,unicycle,0.08610213
+15,unicycle,0.21473026
+16,unicycle,0.35702756

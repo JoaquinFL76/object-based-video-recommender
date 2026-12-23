@@ -1,0 +1,25 @@
+frame,class,confidence
+1,submarine,0.2289699
+2,submarine,0.13756192
+3,unicycle,0.10377235
+4,submarine,0.09473947
+5,unicycle,0.09376816
+6,submarine,0.10797707
+7,unicycle,0.25294548
+8,mountain bike,0.12460918
+9,submarine,0.11556732
+10,aircraft carrier,0.26432046
+11,submarine,0.09287865
+12,unicycle,0.067629546
+13,pole,0.08183395
+14,pole,0.06883346
+15,mountain bike,0.050694168
+16,submarine,0.099470176
+17,unicycle,0.10388445
+18,steam locomotive,0.09489587
+19,alp,0.18604718
+20,alp,0.10314817
+21,submarine,0.07953816
+22,geyser,0.098802514
+23,submarine,0.103903376
+24,steam locomotive,0.13198644

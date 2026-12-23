@@ -1,0 +1,25 @@
+frame,class,confidence
+1,unicycle,0.40945345
+2,tank,0.07689068
+3,alp,0.10752467
+4,unicycle,0.2468023
+5,unicycle,0.16133693
+6,unicycle,0.71763265
+7,unicycle,0.41064903
+8,unicycle,0.75459856
+9,unicycle,0.75168335
+10,unicycle,0.55621433
+11,unicycle,0.43718418
+12,unicycle,0.20179103
+13,unicycle,0.48887813
+14,unicycle,0.22525696
+15,unicycle,0.11308133
+16,park bench,0.09567563
+17,unicycle,0.14276032
+18,bobsled,0.19513796
+19,unicycle,0.16588579
+20,unicycle,0.53863865
+21,unicycle,0.6882446
+22,unicycle,0.43358436
+23,bicycle-built-for-two,0.3549364
+24,tricycle,0.20065132

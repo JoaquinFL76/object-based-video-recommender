@@ -1,0 +1,17 @@
+frame,class,confidence
+1,tricycle,0.2504714
+2,moped,0.22621235
+3,moped,0.28006566
+4,ballplayer,0.11726554
+5,ballplayer,0.18194835
+6,moped,0.17198807
+7,mountain bike,0.16038647
+8,tricycle,0.10060386
+9,tricycle,0.333317
+10,bicycle-built-for-two,0.14914611
+11,mountain bike,0.21580099
+12,tricycle,0.17842406
+13,tricycle,0.3129262
+14,tricycle,0.38126665
+15,bicycle-built-for-two,0.15545611
+16,tricycle,0.14844696

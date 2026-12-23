@@ -1,0 +1,43 @@
+{
+  "run_id": "full-v2",
+  "initial_proposal": "external_evaluation_protocol.json: propuesta inicial; conserva su estado «planned_not_executed» como registro histórico",
+  "executed_record": "external_test_v1/protocol.json: acta del test ejecutado",
+  "fulfilled": [
+    "al menos 10 autores por categoría",
+    "licencias de uso libre y enlace de cada vídeo",
+    "segmentos con inicio y fin fijados",
+    "SHA-256 de cada vídeo y del modelo",
+    "etiquetas anteriores a las predicciones según el registro",
+    "P@10 con catálogo explícito e intervalos por autor",
+    "sin ajustes posteriores; se informan todos los fallos"
+  ],
+  "deviations": [
+    {
+      "proposal": "etiquetas de un revisor independiente",
+      "executed": "las confirmó el autor de la práctica"
+    },
+    {
+      "proposal": "movimiento real de la actividad en el segmento",
+      "executed": "el autor confirmó la categoría de cada vídeo y el segmento es fijo; el acta dice «mirando el segmento», pero eso no garantiza que la actividad se vea en él. En diez de los catorce errores falta, es lejana o hay rótulos. No se revisaron igual los aciertos"
+    },
+    {
+      "proposal": "identificador de evento",
+      "executed": "solo se registró el autor; dos vídeos de un autor pueden ser del mismo evento"
+    },
+    {
+      "proposal": "SHA-256 del extractor en el acta",
+      "executed": "el acta fija el modelo; la huella del extractor está en run.json y en provenance/"
+    },
+    {
+      "proposal": "revisión de casi duplicados",
+      "executed": "se comparó el SHA-256; no se hizo un cribado perceptivo con el catálogo"
+    },
+    {
+      "proposal": "informar de cobertura y abstenciones",
+      "executed": "no se incluyó como métrica del acta; se informan los avisos de fuera de dominio, que no son abstenciones"
+    }
+  ],
+  "after_predictions": "Solo se reescribió features.npz para guardar las huellas como texto; los vectores y las predicciones no cambiaron",
+  "temporal_evidence": "Las fechas son registros del propio proyecto; el ZIP no demuestra por sí solo el orden ni que hubiera una única ejecución",
+  "selection": "external_test_v1_seleccion/ contiene las reglas, los candidatos y el registro de etiquetas"
+}

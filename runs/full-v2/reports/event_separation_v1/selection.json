@@ -1,0 +1,5 @@
+{
+  "classifier": "frequency",
+  "recommender": "probabilities",
+  "selected_before_scoring_test": true
+}

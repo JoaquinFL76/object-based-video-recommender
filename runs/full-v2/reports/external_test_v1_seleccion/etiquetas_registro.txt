@@ -1,0 +1,3 @@
+2026-12-08T23:45:38 filas 1-30 (Biking): confirmadas por el autor, 30 de 30 sí. Sin predicciones calculadas.
+2026-12-09T21:54:16 filas 31-50 (HorseRiding): confirmadas por el autor; 43 y 44 quedan pendientes porque aún no se habían descargado. Sin predicciones calculadas.
+2026-12-09T22:06:00 filas 43-44 (HorseRiding) y 51-69 (Rowing): confirmadas por el autor. Etiquetas completas: 69 de 69. Sin predicciones calculadas.

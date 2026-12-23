@@ -1,0 +1,16 @@
+frame,class,confidence
+1,dam,0.08964955
+2,unicycle,0.8019384
+3,unicycle,0.6212722
+4,unicycle,0.34116995
+5,unicycle,0.3100294
+6,unicycle,0.13771378
+7,unicycle,0.11105152
+8,mountain bike,0.302458
+9,unicycle,0.5385382
+10,lakeside,0.06355487
+11,croquet ball,0.04541308
+12,Samoyed,0.094595894
+13,Great Pyrenees,0.13964935
+14,borzoi,0.054253403
+15,lakeside,0.034808848

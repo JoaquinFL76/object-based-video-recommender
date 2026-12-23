@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "run_id": "full-v2",
+  "videos": 347,
+  "components": 56,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "inner_repeats": 3,
+  "inner_fits": 2250,
+  "test_used": false,
+  "final_model_changed": false,
+  "classification": {
+    "accuracy": 0.9884726224783862,
+    "f1_macro": 0.9884010086079472,
+    "coverage": 1.0,
+    "report": {
+      "Biking": {
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9811320754716981,
+        "support": 108.0
+      },
+      "HorseRiding": {
+        "precision": 0.9776119402985075,
+        "recall": 1.0,
+        "f1-score": 0.9886792452830189,
+        "support": 131.0
+      },
+      "Rowing": {
+        "precision": 0.9908256880733946,
+        "recall": 1.0,
+        "f1-score": 0.9953917050691244,
+        "support": 108.0
+      },
+      "accuracy": 0.9884726224783862,
+      "macro avg": {
+        "precision": 0.9894792094573006,
+        "recall": 0.9876543209876543,
+        "f1-score": 0.9884010086079472,
+        "support": 347.0
+      },
+      "weighted avg": {
+        "precision": 0.9886926181297726,
+        "recall": 0.9884726224783862,
+        "f1-score": 0.9884194508083122,
+        "support": 347.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        104,
+        3,
+        1
+      ],
+      [
+        0,
+        131,
+        0
+      ],
+      [
+        0,
+        0,
+        108
+      ]
+    ],
+    "abstentions_by_true_class": {
+      "Biking": 0,
+      "HorseRiding": 0,
+      "Rowing": 0
+    },
+    "accuracy_ci95": [
+      0.9649097082883161,
+      1.0
+    ],
+    "component_mean_accuracy": 0.988095238095238,
+    "majority_accuracy": 0.37752161383285304,
+    "log_loss": 0.06297134674373392
+  },
+  "retrieval": {
+    "base": {
+      "p10": 0.9645533141210376,
+      "p10_ci95": [
+        0.9456193443251534,
+        0.98017375316579
+      ],
+      "coverage": 1.0,
+      "mean_distinct_groups": 5.112391930835735,
+      "component_mean_p10": 0.9622690999476714
+    },
+    "diversified": {
+      "p10": 0.9299711815561961,
+      "p10_ci95": [
+        0.900915015015015,
+        0.9564740872174722
+      ],
+      "coverage": 1.0,
+      "mean_distinct_groups": 10.0,
+      "component_mean_p10": 0.9245666535845107
+    }
+  },
+  "diversity_p10_difference": -0.0345821325648415,
+  "diversity_difference_ci95": [
+    -0.04847756068776738,
+    -0.02194908625471094
+  ]
+}
